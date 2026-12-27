@@ -19,7 +19,9 @@ h1, h2, h3, .button { font-family: Saira, sans-serif; line-height: 1.15; text-wr
 a { color: #b9a4ff } a:focus-visible { outline: 3px solid #b9a4ff; outline-offset: 3px }
 img { display: block; max-width: 100%; height: auto }
 .hero { padding: 36px 0 32px; text-align: center }
-.hero .logo { width: 170px; margin: 0 auto 20px }
+.hero .logo { width: 190px; margin: 0 auto }
+.by { display: flex; justify-content: center; align-items: center; gap: 8px; color: #a49dba; font-size: 14px; line-height: 1; margin: 10px 0 24px }
+.by img { width: 84px }
 h1 { font-size: clamp(25px, 3.6vw, 33px); font-weight: 650; max-width: 19em; margin: 0 auto }
 .lead { color: #bdb7cf; max-width: 40em; margin: 12px auto 20px; font-size: 16px; text-wrap: balance }
 .button { display: inline-block; background: #7c5ae6; color: #fff; text-decoration: none; font-weight: 600; font-size: 16px; padding: 10px 26px; border-radius: 99px }
@@ -42,6 +44,7 @@ footer img { width: 96px; margin-right: auto }
 <main>
 <section class="hero">
 <img class="logo" src="images/nightboot-on-dark.svg" alt="Nightboot">
+<p class="by">by <img src="images/ebonlabs-on-dark.svg" alt="Ebon Labs"></p>
 <h1>Every operating system you might need, on one USB drive or over your network.</h1>
 <p class="lead">Pick the systems you want. Nightboot downloads them from their makers and checks them. Then start a computer from the drive, or straight from your Mac with network boot.</p>
 <a class="button" href="https://github.com/EbonLabs/ELR-Nightboot/releases/latest/download/Nightboot.dmg">Download for Mac</a>
