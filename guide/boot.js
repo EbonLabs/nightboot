@@ -23,7 +23,7 @@ async function start(s) {
     }
     await wait(350); if (mine !== run) return
     stop.before(say(s.says || `${s.name} is raring to go.`, "says"), say("On a real drive it would be starting now. This is only a web page, so your computer is safe."))
-    const get = document.createElement("a"); get.className = "button"; get.href = "https://github.com/EbonLabs/ELR-Nightboot/releases/latest/download/Nightboot.dmg"; get.textContent = "Get the real thing"; stop.before(get); boot.scrollTop = 9999
+    const get = document.createElement("a"); get.className = "button"; get.href = "https://github.com/EbonLabs/nightboot/releases/latest/download/Nightboot.dmg"; get.textContent = "Get the real thing"; stop.before(get); boot.scrollTop = 9999
 }
 function close() { run++; boot.hidden = true; list.children[at].focus({ preventScroll: true }) }
 list.addEventListener("keydown", e => {
