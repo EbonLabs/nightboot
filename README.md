@@ -4,7 +4,7 @@
 
 ![The Nightboot boot menu, with ten folders of systems beside a purple black hole](images/boot-menu.jpg)
 
-Nightboot sets up a USB drive that starts a computer into a menu of operating systems. Pick the ones you want and it downloads them from their makers, checks them and keeps them up to date. It can also write a single system to a drive or memory card, or start other computers over your network.
+Nightboot sets up a USB drive that starts a computer into a menu of operating systems. Pick the ones you want and it downloads them from their makers, checks them and keeps the copies on your drive up to date. It can also write a single system to a drive or memory card, or start other computers over your network.
 
 ![The Systems page, with the most popular systems and every kind down the side](images/systems.jpg)
 
