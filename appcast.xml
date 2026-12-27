@@ -1,9 +1,34 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Nightboot</title>
         <sparkle:bundleIdentifier>com.ebonlabs.nightboot</sparkle:bundleIdentifier>
+        <item>
+            <title>0.20</title>
+            <pubDate>Sun, 27 Dec 2026 04:20:03 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>0.20</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[A small release to try out updating. Nothing else in Nightboot has changed since 0.19.
+
+**Updates**
+
+* This is the first version Nightboot can fetch by itself. If you came from 0.19 without downloading anything, it worked.
+
+**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
+
+**If you have 0.19,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
+
+**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/ELR-Nightboot/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/ELR-Nightboot/releases/download/v0.20-beta/Nightboot.dmg" length="56269694" type="application/octet-stream" sparkle:edSignature="F/MuYIdhZfunNr1+V7DWDoegMmxqKzRHXAMc4Mb8PlH1QKsp5jHq1BODfov03Ojy1j08ea6MsrzTmD+RtPloCg=="/>
+        </item>
         <item>
             <title>0.19</title>
             <pubDate>Sun, 27 Dec 2026 04:09:24 +0000</pubDate>
@@ -43,10 +68,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 * on a handheld, whether the sticks, sound and Wi-Fi worked
 * a photo of anything odd, including the boot menu
 ]]></description>
-            <enclosure url="https://github.com/EbonLabs/ELR-Nightboot/releases/download/v0.19-beta/Nightboot.dmg" length="56269707" type="application/octet-stream" sparkle:edSignature="3hpdJMX5nOV2R99av26ZCPsX1uSqM9ZQE7CWWalUaajax2jYhxLt/nc93lRCRSGl6aaKZUMTEwPxhfH7msKzBQ=="></enclosure>
+            <enclosure url="https://github.com/EbonLabs/ELR-Nightboot/releases/download/v0.19-beta/Nightboot.dmg" length="56269707" type="application/octet-stream" sparkle:edSignature="3hpdJMX5nOV2R99av26ZCPsX1uSqM9ZQE7CWWalUaajax2jYhxLt/nc93lRCRSGl6aaKZUMTEwPxhfH7msKzBQ=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: f5JrLONakzrCjYRXU1Qvc7mStZ6u+BXz+E+wm2yKHmPX0nVwlkWKCQjWjEyelIqftOFmA6vv+7os5nZqNvvdAg==
-length: 3197
+</rss>
+<!-- sparkle-signatures:
+edSignature: 8E0GNCMzyRzOzydCD8xDFUCYE2xJPQUyYdF9A8z+1oxwS2s7iGNzNe9AGVmqjKJDpSojpt+Iz4ikGhp3Y44tAQ==
+length: 4954
 -->
