@@ -1,0 +1,62 @@
+@font-face { font-family: Saira; src: url(../fonts/Saira.ttf); font-weight: 100 900; font-display: swap }
+* { box-sizing: border-box; margin: 0 }
+[hidden] { display: none !important }
+html { scroll-padding-top: 84px }
+body { background: var(--bg); color: var(--text); font: 15.5px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif }
+h1, h2, h3, .button { font-family: Saira, sans-serif; line-height: 1.2; text-wrap: balance }
+a { color: var(--link) } :focus-visible { outline: 3px solid var(--link); outline-offset: 2px }
+.icon { width: 20px; height: 20px; flex: none; fill: none; stroke: var(--icon); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+.skip { position: absolute; left: -999px } .skip:focus { left: 12px; top: 12px; z-index: 9; background: var(--bg); padding: 8px 14px }
+
+header { position: sticky; top: 0; z-index: 5; background: var(--bar); backdrop-filter: blur(14px); border-bottom: 1px solid var(--faint) }
+header > div { display: flex; align-items: center; gap: 16px; width: min(1080px, 100% - 40px); height: 62px; margin: auto }
+.logo img { display: block } .home { color: var(--mid); text-decoration: none; font-weight: 600; padding-left: 16px; border-left: 1px solid var(--line) } .home:hover { color: var(--strong) }
+.button { background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; padding: 9px 18px; border-radius: 99px; white-space: nowrap } .button:hover { background: var(--press) }
+.search { position: relative; flex: 0 1 330px; margin-left: auto } .search > .icon { position: absolute; left: 13px; top: 10px; width: 17px; stroke: var(--dim) }
+input { width: 100%; font: inherit; font-size: 15px; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 99px; padding: 6px 16px } .search input { padding-left: 38px } input::placeholder { color: var(--dim) }
+.hits { position: absolute; right: 0; top: calc(100% + 8px); width: min(460px, 100vw - 40px); max-height: min(480px, 100vh - 90px); overflow: auto; background: var(--pop); border: 1px solid var(--edge); border-radius: 16px; padding: 6px; box-shadow: 0 18px 50px var(--shadow) }
+.hits a { display: block; padding: 10px 14px; border-radius: 11px; color: inherit; text-decoration: none; line-height: 1.45 } .hits a:hover, .hits a:focus-visible { background: var(--hit) }
+.hits small { color: var(--dim); margin-left: 8px; display: inline-block } .hits span { display: block; color: var(--mid); font-size: 14px } .hits p { padding: 12px 14px; color: var(--mid) }
+
+main { min-width: 0 } h1 { font-size: 30px; font-weight: 650 } .lead { color: var(--mid); font-size: 17px; margin-top: 6px }
+.front { width: min(1080px, 100% - 40px); margin: 44px auto 0 } .front h2 { font-size: 19px; font-weight: 600; margin: 34px 0 12px }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px }
+.cards a, .next a { color: inherit; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 16px } .cards a:hover, .next a:hover { border-color: var(--press); background: var(--lift) }
+.cards a { padding: 18px 20px; display: flex; flex-direction: column } .cards .icon { width: 38px; height: 38px; padding: 9px; background: var(--tint); border-radius: 11px; margin-bottom: 12px } .cards span { color: var(--mid); font-size: 14.5px }
+
+.with-side { width: min(1080px, 100% - 40px); margin: 36px auto 0; display: grid; grid-template-columns: 232px minmax(0, 700px); gap: 52px }
+.side > div { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow: auto; padding-bottom: 12px }
+.side h2 { font-size: 13px; font-weight: 600; color: var(--dim); margin: 20px 0 6px 12px } .side div h2:first-child { margin-top: 0 }
+.side a { display: flex; align-items: center; gap: 10px; padding: 6px 12px; border-radius: 10px; color: var(--soft); text-decoration: none; font-size: 14px; line-height: 1.4 } .side a .icon { width: 16px; height: 16px }
+.side a:hover { background: var(--hit); color: var(--strong) } .side a[aria-current] { background: var(--accent); color: #fff; font-weight: 600 } .side a[aria-current] .icon { stroke: #fff }
+.side button { display: flex; align-items: center; gap: 10px; width: 100%; font: inherit; font-weight: 600; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px }
+
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 28px } .jump a { font-size: 13.5px; line-height: 1.4; padding: 5px 13px; border: 1px solid var(--line); border-radius: 99px; color: var(--soft); text-decoration: none } .jump a:hover { border-color: var(--press); color: var(--strong) }
+main > h2 { font-size: 21px; font-weight: 600; margin: 38px 0 10px } .with-side main > p, .with-side main > ol, .with-side main > aside, .with-side main > dl { margin-top: 18px } .with-side main > h2 + * { margin-top: 0 } .with-side main > .lead { margin-top: 6px }
+main p, main li, dd { color: var(--soft) } main b { color: var(--strong); font-weight: 600 }
+ol { list-style: none; padding: 0; counter-reset: n } ol li { counter-increment: n; position: relative; padding: 3px 0 18px 48px } ol li:last-child { padding-bottom: 0 }
+ol li::before { content: counter(n); position: absolute; left: 0; top: 0; width: 31px; height: 31px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 600; font-size: 14px; display: grid; place-items: center }
+ol li:not(:last-child)::after { content: ""; position: absolute; left: 14.5px; top: 31px; bottom: 0; width: 2px; background: var(--rail) }
+aside { display: flex; gap: 12px; background: var(--warnbg); border: 1px solid var(--warnline); border-radius: 14px; padding: 14px 16px } aside .icon { stroke: var(--warn); margin-top: 3px }
+details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-top: 10px } .lead + details { margin-top: 24px } details[open] { border-color: var(--edge) }
+summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 13px 18px; cursor: pointer; list-style: none; border-radius: 14px } summary::-webkit-details-marker { display: none }
+summary h2 { font: 600 15.5px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif } summary .icon { width: 17px; stroke: var(--dim) } details[open] summary .icon { transform: rotate(180deg) } details p { padding: 0 18px 16px }
+dl { display: grid; gap: 8px } dl > div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 13px 18px } dt { font-weight: 600 } code { font: 14px ui-monospace, Menlo, Consolas, monospace; color: var(--code); overflow-wrap: anywhere }
+
+.shot { display: block; width: 100%; height: auto; margin-top: 22px; border: 1px solid var(--line); border-radius: 14px }
+.find { display: block; margin-bottom: 6px } .find span { display: block; font-size: 14px; color: var(--dim); margin-bottom: 6px } .find input { border-radius: 12px; padding: 9px 14px }
+.keys h3 { font-size: 16px; font-weight: 600; margin: 22px 0 8px } .keys ul { list-style: none; padding: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden }
+.keys li { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 12px 18px } .keys li + li { border-top: 1px solid var(--faint) } .keys li:target { background: var(--tint) } .keys p { font-size: 14.5px; line-height: 1.5 } .keys .quiet { color: var(--dim) }
+.caps { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 6px; flex: 0 0 236px } kbd { font: 600 13px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; white-space: nowrap; background: var(--key); border: 1px solid var(--keyline); border-bottom-width: 3px; border-radius: 8px; padding: 8px 11px } .then { color: var(--dim); font-size: 13px }
+.after { border-top: 1px solid var(--faint); padding-top: 28px } .next { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px } .next a { display: flex; align-items: center; gap: 11px; padding: 13px 16px; font-size: 14.5px; line-height: 1.35 } .next .icon:last-child { margin-left: auto; width: 16px; stroke: var(--dim) }
+footer { width: min(1080px, 100% - 40px); margin: 64px auto 0; padding: 26px 0 40px; border-top: 1px solid var(--faint); display: flex; flex-wrap: wrap; align-items: center; gap: 12px 26px; font-size: 14px } footer img { margin-right: auto }
+
+@media (max-width: 860px) {
+    .cards { grid-template-columns: 1fr 1fr } .with-side { display: block; margin-top: 20px } .side { margin-bottom: 26px } .side > div { position: static; max-height: none; padding-top: 14px } .side button:not([hidden])[aria-expanded=false] + div { display: none }
+}
+@media (max-width: 620px) {
+    header > div { gap: 12px } .button, header .home { display: none } .search { flex: 1 } .logo img { width: 104px } input { font-size: 16px } .search input { padding-right: 6px } .hits { right: -50px }
+    .cards { grid-template-columns: 1fr; gap: 10px } .cards a { padding: 14px 16px; display: grid; grid-template-columns: 38px 1fr; column-gap: 14px } .cards .icon { grid-row: span 2; margin: 2px 0 0 } h1 { font-size: 26px } .front { margin-top: 28px }
+    .keys li { flex-direction: column; align-items: flex-start; gap: 10px } .caps { flex: none; justify-content: flex-start }
+}
+@media print { header, .side, .jump, .next, .after, footer { display: none } body, main * { background: none; color: #000 !important } }
