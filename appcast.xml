@@ -1,0 +1,52 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Nightboot</title>
+        <sparkle:bundleIdentifier>com.ebonlabs.nightboot</sparkle:bundleIdentifier>
+        <item>
+            <title>0.19</title>
+            <pubDate>Sun, 27 Dec 2026 04:09:24 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>0.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Nightboot now keeps itself up to date. This is the last version you need to download by hand.
+
+**Updates**
+
+* Nightboot looks for a new version when you open it and once a day, and gets it ready in the background.
+* When one is ready, a card appears in the window and in the menu bar. Restart when it suits you.
+* An update never interrupts a drive being written, a download or network boot.
+* To look for yourself, or to turn automatic updates off, go to Settings, About. Check for updates is in the Nightboot menu too.
+* Every update is checked before it is installed. One that has been changed on the way is refused.
+
+**Menu bar**
+
+* Nightboot has its own icon in the menu bar, with a new drop down. A violet dot shows when it is busy.
+* Closing the window leaves Nightboot running in the menu bar. To stop it, choose Quit.
+
+**Version numbers**
+
+* Numbering starts again at 0.19 beta, which follows 1.0 beta 18. Version 1.0 is being kept for the first finished release.
+
+**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
+
+**To install,** open the disk image and drag Nightboot into Applications, replacing the old one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/ELR-Nightboot/issues), with
+
+* the make and model of the computer or handheld you started, and whether the key or buttons in the guide were right
+* whether Secure Boot was on
+* which systems opened and which didn't
+* if you used network boot, how much memory the PC has and how far it got
+* on a handheld, whether the sticks, sound and Wi-Fi worked
+* a photo of anything odd, including the boot menu
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/ELR-Nightboot/releases/download/v0.19-beta/Nightboot.dmg" length="56269707" type="application/octet-stream" sparkle:edSignature="3hpdJMX5nOV2R99av26ZCPsX1uSqM9ZQE7CWWalUaajax2jYhxLt/nc93lRCRSGl6aaKZUMTEwPxhfH7msKzBQ=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: f5JrLONakzrCjYRXU1Qvc7mStZ6u+BXz+E+wm2yKHmPX0nVwlkWKCQjWjEyelIqftOFmA6vv+7os5nZqNvvdAg==
+length: 3197
+-->
