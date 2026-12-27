@@ -26,6 +26,6 @@ Nightboot is free while in beta. After that, the plan is a trial that doesn't lo
 
 ## Something wrong?
 
-[Tell us here](https://github.com/EbonLabs/ELR-Nightboot/issues). Please say which version of Nightboot you have, which Mac, and the make and model of the computer you were starting.
+[The guide](https://ebonlabs.github.io/ELR-Nightboot/guide/) covers how to open the boot menu on any computer and how to fix the usual problems. If it doesn't help, [tell us here](https://github.com/EbonLabs/ELR-Nightboot/issues). Please say which version of Nightboot you have, which Mac, and the make and model of the computer you were starting.
 
 This place holds downloads only. The licences of everything included are inside the app.

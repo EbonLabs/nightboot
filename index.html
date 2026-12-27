@@ -10,50 +10,63 @@
 <meta property="og:image" content="https://ebonlabs.github.io/ELR-Nightboot/images/boot-menu.jpg">
 <meta name="theme-color" content="#07060c">
 <link rel="icon" type="image/svg+xml" href="images/nightboot-icon.svg">
+<link rel="stylesheet" href="guide/theme.css">
+<script src="guide/theme.js"></script>
 <style>
 @font-face { font-family: Saira; src: url(fonts/Saira.ttf); font-weight: 100 900; font-display: swap }
 * { box-sizing: border-box; margin: 0 }
-body { background: #07060c; color: #f3f1fa; font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color-scheme: dark }
+body { background: var(--bg); color: var(--text); font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif }
 main, footer { width: min(860px, 100% - 40px); margin-inline: auto }
 h1, h2, h3, .button { font-family: Saira, sans-serif; line-height: 1.15; text-wrap: balance }
-a { color: #b9a4ff } a:focus-visible { outline: 3px solid #b9a4ff; outline-offset: 3px }
+a { color: var(--link) } a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px }
 img { display: block; max-width: 100%; height: auto }
+main { position: relative } main > .theme { position: absolute; top: 18px; right: 0 }
 .hero { padding: 36px 0 32px; text-align: center }
 .hero .logo { width: 190px; margin: 0 auto }
-.by { display: flex; justify-content: center; align-items: center; gap: 8px; color: #a49dba; font-size: 14px; line-height: 1; margin: 10px 0 24px }
+.by { display: flex; justify-content: center; align-items: center; gap: 8px; color: var(--dim); font-size: 14px; line-height: 1; margin: 10px 0 24px }
 .by img { width: 84px }
 h1 { font-size: clamp(25px, 3.6vw, 33px); font-weight: 650; max-width: 19em; margin: 0 auto }
-.lead { color: #bdb7cf; max-width: 40em; margin: 12px auto 20px; font-size: 16px; text-wrap: balance }
-.button { display: inline-block; background: #7c5ae6; color: #fff; text-decoration: none; font-weight: 600; font-size: 16px; padding: 10px 26px; border-radius: 99px }
-.button:hover { background: #8a6bee }
-.small { color: #a49dba; font-size: 13px; margin-top: 10px }
-.shot { border-radius: 14px; border: 1px solid #2c2740; width: 100% }
+.lead { color: var(--mid); max-width: 40em; margin: 12px auto 20px; font-size: 16px; text-wrap: balance }
+.button { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; font-size: 16px; padding: 10px 26px; border-radius: 99px }
+.button:hover { background: var(--press) }
+.quiet { background: var(--quiet); color: var(--text); margin-left: 6px } .quiet:hover { background: var(--quieter) }
+.small { color: var(--dim); font-size: 13px; margin-top: 10px }
+.shot { border-radius: 14px; border: 1px solid var(--line); width: 100% }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 24px; padding: 44px 0 }
 .pair img { aspect-ratio: 1600 / 987; object-fit: cover; object-position: top }
 .pair h2 { margin: 16px 0 5px } h2 { font-size: 20px; font-weight: 600 }
-.pair p, li, .box p { color: #bdb7cf }
-.box { background: #12101b; border: 1px solid #2c2740; border-radius: 16px; padding: 26px 30px; margin-bottom: 28px }
-ol { padding-left: 1.3em; margin: 10px 0 } li { margin: 5px 0; padding-left: 4px } li b { color: #f3f1fa }
+.wide { padding-bottom: 44px } .wide h2 { margin: 16px 0 5px }
+.pair p, .wide p, li, .box p { color: var(--mid) }
+.box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 26px 30px; margin-bottom: 28px }
+ol { padding-left: 1.3em; margin: 10px 0 } li { margin: 5px 0; padding-left: 4px } li b { color: var(--text) }
 .box p + p { margin-top: 10px } .box h2 + p { margin-top: 12px }
-footer { padding: 28px 0 44px; color: #a49dba; font-size: 14px; display: flex; gap: 14px 28px; flex-wrap: wrap; align-items: center }
+footer { padding: 28px 0 44px; color: var(--dim); font-size: 14px; display: flex; gap: 14px 28px; flex-wrap: wrap; align-items: center }
 footer img { width: 96px; margin-right: auto }
+@media (max-width: 480px) { .button { margin: 5px 3px } }
 @media (max-width: 720px) { .pair { grid-template-columns: 1fr; padding: 36px 0 } .box { padding: 22px 20px } footer img { width: 100px; margin-right: calc(100% - 100px) } }
 </style>
 </head>
 <body>
 <main>
+<button class="theme" type="button" hidden><svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg><svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></button>
 <section class="hero">
-<img class="logo" src="images/nightboot-on-dark.svg" alt="Nightboot">
-<p class="by">by <img src="images/ebonlabs-on-dark.svg" alt="Ebon Labs"></p>
+<img class="logo on-dark" src="images/nightboot-on-dark.svg" alt="Nightboot"><img class="logo on-light" src="images/nightboot-on-light.svg" alt="Nightboot">
+<p class="by">by <img class="on-dark" src="images/ebonlabs-on-dark.svg" alt="Ebon Labs"><img class="on-light" src="images/ebonlabs-on-light.svg" alt="Ebon Labs"></p>
 <h1>Every operating system you might need, on one USB drive or over your network.</h1>
 <p class="lead">Pick the systems you want. Nightboot downloads them from their makers and checks them. Then start a computer from the drive, or straight from your Mac with network boot.</p>
 <a class="button" href="https://github.com/EbonLabs/ELR-Nightboot/releases/latest/download/Nightboot.dmg">Download for Mac</a>
+<a class="button quiet" href="guide/">Read the guide</a>
 <p class="small">Free while in beta. Needs macOS 14 or later, Apple silicon or Intel.</p>
 </section>
-<img class="shot" src="images/boot-menu.jpg" width="1600" height="900" alt="The Nightboot boot menu, with ten folders of systems beside a purple black hole">
+<img class="shot on-dark" src="images/boot-menu.jpg" width="1600" height="900" alt="The Nightboot boot menu, with ten folders of systems beside a purple black hole"><img class="shot on-light" src="images/boot-menu-light.jpg" width="1600" height="900" alt="The Nightboot boot menu in its light look, with ten folders of systems beside a purple black hole on pale paper">
 <section class="pair">
-<div><img class="shot" src="images/systems.jpg" width="1600" height="987" alt="The Systems page, with the most popular systems and every kind down the side"><h2>More than 170 systems to choose from</h2><p>Windows, Ubuntu, Fedora, Bazzite, Proxmox, rescue tools, Raspberry Pi images and plenty more, kept up to date for you. Got something else? Add your own ISO or disk image and it goes in the same menu.</p></div>
-<div><img class="shot" src="images/network.jpg" width="1600" height="1099" alt="The Network boot page"><h2>No drive? Use network boot</h2><p>Start another computer straight from your Mac and install Windows or Linux on it, with no USB drive at all.</p></div>
+<div><img class="shot on-dark" src="guide/images/systems.jpg" width="1400" height="961" loading="lazy" alt="The Systems page, with the most popular systems and every kind down the side"><img class="shot on-light" src="guide/images/systems-light.jpg" width="1400" height="961" loading="lazy" alt="The Systems page, with the most popular systems and every kind down the side"><h2>More than 170 systems to choose from</h2><p>Windows, Ubuntu, Fedora, Bazzite, Proxmox, rescue tools, Raspberry Pi images and plenty more, kept up to date for you. Got something else? Add your own ISO or disk image and it goes in the same menu. <a href="guide/choosing-a-system/">Not sure which to pick?</a></p></div>
+<div><img class="shot on-dark" src="images/network.jpg" width="1600" height="987" loading="lazy" alt="The Network boot page"><img class="shot on-light" src="images/network-light.jpg" width="1600" height="987" loading="lazy" alt="The Network boot page"><h2>No drive? Use network boot</h2><p>Start another computer straight from your Mac and install Windows or Linux on it, with no USB drive at all.</p></div>
+</section>
+<section class="wide">
+<img class="shot on-dark" src="images/themes.jpg" width="1600" height="1034" loading="lazy" alt="The Appearance page in Settings, with twelve themes from Ebon to Bubblegum and pictures of the window and the boot menu"><img class="shot on-light" src="images/themes-light.jpg" width="1600" height="1034" loading="lazy" alt="The Appearance page in Settings, with twelve themes from Ebon to Bubblegum and pictures of the window and the boot menu">
+<h2>Make it yours</h2>
+<p>Pick from twelve themes, each with a light and a dark side, and choose a top bar or a sidebar. Your boot menu can wear the same theme, and F6 swaps it between light and dark. <a href="guide/themes/">More about themes</a></p>
 </section>
 <section class="box">
 <h2>Installing it</h2>
@@ -62,7 +75,8 @@ footer img { width: 96px; margin-right: auto }
 <li>Open Nightboot. It isn't notarised yet, so macOS blocks it the first time. Choose <b>Done</b>.</li>
 <li>Go to System Settings, Privacy &amp; Security, scroll down and choose <b>Open Anyway</b>.</li>
 </ol>
-<p>After that Nightboot keeps itself up to date. Setting up a new drive erases it, so check there is nothing on it you want to keep.</p>
+<p>After that Nightboot keeps itself up to date. <a href="guide/installing-and-updating/">More about installing and updating</a>.</p>
+<p> Setting up a new drive erases it, so check there is nothing on it you want to keep.</p>
 </section>
 <section class="box">
 <h2>What it costs</h2>
@@ -71,7 +85,8 @@ footer img { width: 96px; margin-right: auto }
 </section>
 </main>
 <footer>
-<img src="images/ebonlabs-on-dark.svg" alt="Ebon Labs">
+<img class="on-dark" src="images/ebonlabs-on-dark.svg" alt="Ebon Labs"><img class="on-light" src="images/ebonlabs-on-light.svg" alt="Ebon Labs">
+<a href="guide/">Guide</a>
 <a href="https://github.com/EbonLabs/ELR-Nightboot/releases">What's new</a>
 <a href="https://github.com/EbonLabs/ELR-Nightboot/issues">Report a problem</a>
 </footer>
