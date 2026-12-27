@@ -20,6 +20,10 @@ After that Nightboot keeps itself up to date and asks you to restart it when it 
 
 Setting up a new drive erases it, so check there is nothing on it you want to keep.
 
+## What it costs
+
+Nightboot is free while in beta. After that, the plan is a trial that doesn't lock you out when it ends. It will ask you now and then to buy a licence, and carry on working if you don't. We also plan to take donations, for anyone who would like to chip in.
+
 ## Something wrong?
 
 [Tell us here](https://github.com/EbonLabs/ELR-Nightboot/issues). Please say which version of Nightboot you have, which Mac, and the make and model of the computer you were starting.
