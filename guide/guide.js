@@ -54,3 +54,33 @@ for (const k of document.querySelectorAll(".keys")) {
         none.hidden = any
     })
 }
+
+// A soft light follows the pointer over the cards
+for (const c of document.querySelectorAll(".cards a")) c.addEventListener("pointermove", e => { const r = c.getBoundingClientRect(); c.style.setProperty("--x", e.clientX - r.left + "px"); c.style.setProperty("--y", e.clientY - r.top + "px") })
+
+// Steps can be ticked off, and stay ticked until the tab is closed
+const calm = matchMedia("(prefers-reduced-motion: reduce)")
+document.querySelectorAll("main ol").forEach((list, n) => {
+    const key = "steps " + location.pathname + " " + n, items = [...list.children]; let did = []
+    try { did = JSON.parse(sessionStorage.getItem(key)) ?? [] } catch {}
+    const ticks = items.map((li, i) => {
+        const b = document.createElement("button"); b.type = "button"; b.className = "tick"; b.setAttribute("aria-label", `Step ${i + 1} done`); b.title = "Tick this off"; li.prepend(b)
+        b.addEventListener("click", () => { const on = !did.includes(i); did = on ? [...did, i] : did.filter(x => x !== i); show(); if (on && did.length === items.length) party(b) }); return b
+    })
+    function show() {
+        items.forEach((li, i) => { li.classList.toggle("did", did.includes(i)); ticks[i].setAttribute("aria-pressed", did.includes(i)) })
+        try { sessionStorage.setItem(key, JSON.stringify(did)) } catch {}
+        const old = list.nextElementSibling?.classList.contains("done") ? list.nextElementSibling : null, all = did.length === items.length
+        if (!all) old?.remove()
+        else if (!old) { const p = document.createElement("p"), again = document.createElement("button"); p.className = "done"; p.setAttribute("role", "status"); p.append("All done. Nice work!", again); again.type = "button"; again.textContent = "Start again"; again.addEventListener("click", () => { did = []; show(); ticks[0].focus() }); list.after(p) }
+    }
+    show()
+})
+function party(from) {
+    if (calm.matches) return
+    const r = from.getBoundingClientRect()
+    for (let i = 0; i < 22; i++) {
+        const s = document.createElement("i"), a = Math.random() * 2 * Math.PI, d = 50 + Math.random() * 110; s.className = "spark"; s.style.left = r.left + 12 + "px"; s.style.top = r.top + 12 + "px"; document.body.append(s)
+        s.animate([{ transform: "none", opacity: 1 }, { transform: `translate(${Math.cos(a) * d}px, ${Math.sin(a) * d + 40}px) scale(.2)`, opacity: 0 }], { duration: 700 + Math.random() * 500, easing: "cubic-bezier(.1, .7, .4, 1)" }).onfinish = () => s.remove()
+    }
+}
