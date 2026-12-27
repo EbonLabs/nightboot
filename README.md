@@ -12,7 +12,7 @@ Nightboot sets up a USB drive that starts a computer into a menu of operating sy
 
 You need a Mac with macOS 14 or later, Apple silicon or Intel.
 
-1. Download `Nightboot.dmg` from the newest version under [Releases](https://github.com/EbonLabs/ELR-Nightboot/releases).
+1. Download `Nightboot.dmg` from the newest version under [Releases](https://github.com/EbonLabs/nightboot/releases).
 2. Open it and drag Nightboot into Applications.
 3. Open Nightboot. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**, then go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
 
@@ -26,6 +26,6 @@ Nightboot is free while in beta. After that, the plan is a trial that doesn't lo
 
 ## Something wrong?
 
-[The guide](https://ebonlabs.github.io/ELR-Nightboot/guide/) covers how to open the boot menu on any computer and how to fix the usual problems. If it doesn't help, [tell us here](https://github.com/EbonLabs/ELR-Nightboot/issues). Please say which version of Nightboot you have, which Mac, and the make and model of the computer you were starting.
+[The guide](https://ebonlabs.github.io/nightboot/guide/) covers how to open the boot menu on any computer and how to fix the usual problems. If it doesn't help, [tell us here](https://github.com/EbonLabs/nightboot/issues). Please say which version of Nightboot you have, which Mac, and the make and model of the computer you were starting.
 
 This place holds downloads only. The licences of everything included are inside the app.
