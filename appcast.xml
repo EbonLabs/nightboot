@@ -7,6 +7,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Nightboot</title>
         <sparkle:bundleIdentifier>com.ebonlabs.nightboot</sparkle:bundleIdentifier>
         <item>
+            <title>0.23</title>
+            <pubDate>Sun, 27 Dec 2026 11:13:12 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>0.23</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[A small one this time.
+
+**New**
+
+* Settings, About has a button for the Ebon Labs Ko-fi page. Point at it and the cup steams.
+
+There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
+
+**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
+
+**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
+
+**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.23-beta/Nightboot.dmg" length="62039462" type="application/octet-stream" sparkle:edSignature="zLmw34mMfvbm1xNQes67OP0kLUy97yASnOigUGl5lY1J5hkaDtBTMH05MfCnmdKoLHtO/2p9fmUxKGbajgXrCA=="/>
+        </item>
+        <item>
             <title>0.22</title>
             <pubDate>Sun, 27 Dec 2026 09:40:59 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -69,32 +94,9 @@ The guide is now [on the web](https://ebonlabs.github.io/ELR-Nightboot/guide/) t
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/ELR-Nightboot/releases/download/v0.21-beta/Nightboot.dmg" length="62030535" type="application/octet-stream" sparkle:edSignature="9rKiFYj7uuejpwKm1d78uGznxeQuRU+s6yV2NDMpw3fjcXFPyHLz5sK9kjFK5YY+gs+3wb8OKqm+Z9TV5MppDA=="/>
         </item>
-        <item>
-            <title>0.20</title>
-            <pubDate>Sun, 27 Dec 2026 04:20:03 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>0.20</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[A small release to try out updating. Nothing else in Nightboot has changed since 0.19.
-
-**Updates**
-
-* This is the first version Nightboot can fetch by itself. If you came from 0.19 without downloading anything, it worked.
-
-**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
-
-**If you have 0.19,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
-
-**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/ELR-Nightboot/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/ELR-Nightboot/releases/download/v0.20-beta/Nightboot.dmg" length="56269694" type="application/octet-stream" sparkle:edSignature="F/MuYIdhZfunNr1+V7DWDoegMmxqKzRHXAMc4Mb8PlH1QKsp5jHq1BODfov03Ojy1j08ea6MsrzTmD+RtPloCg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: KgSxJI4+bK3OehLBpYr/75hwKoU+tO4Bd0n5anD7jloVcwM9E93SSYSuAm2o5M9ewUjEYz6MKZyF0cKtHXLzAg==
-length: 7025
+edSignature: M4m4/G9AD+UGqymv7wcoSdVPU4FNLpPXT5QDaUrE5xYq3kWMksCkhRYBcSp+bOzw4dEIOO5h+WRaVrt/BOkJDg==
+length: 7071
 -->
