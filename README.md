@@ -1,6 +1,6 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/nightboot-on-dark.svg"><img src="images/nightboot-on-light.svg" alt="Nightboot" width="340"></picture></p>
 
-<p align="center"><b>Every operating system you might need, on one USB drive.</b><br>Official downloads for the Mac app by Ebon Labs.</p>
+<p align="center"><b>Every operating system you might need, on one USB drive or over your network.</b><br>Official downloads for the Mac app by Ebon Labs.</p>
 
 ![The Nightboot boot menu, with ten folders of systems beside a purple black hole](images/boot-menu.jpg)
 
