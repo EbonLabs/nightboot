@@ -6,7 +6,7 @@ const phone = matchMedia("(max-width: 720px)")
 const HOLE = { x: .7365, y: .272, tilt: -.3, flat: .3 }, COUNT = 9
 const bits = tiles.map((e, i) => ({ e, far: .13 + .2 * (i % COUNT) / COUNT, turn: i * 2.4, on: i < COUNT })), rest = bits.filter(b => !b.on)
 const stars = Array.from({ length: 130 }, () => ({ x: Math.random(), y: Math.random(), r: .4 + Math.random() * 1.1, p: Math.random() * 6.3, s: .4 + Math.random() * 1.6 })); let comet = null
-let wide = 0, last = 0, seen = true, inked = "", ink = ""
+let wide = 0, last = 0, next = 0, seen = true, inked = "", ink = ""
 
 function size() { const r = space.getBoundingClientRect(), k = Math.min(devicePixelRatio || 1, 2); wide = r.width; canvas.width = r.width * k; canvas.height = r.height * k; pen.setTransform(k, 0, 0, k, 0, 0) }
 function place(b) {
@@ -32,9 +32,9 @@ function frame(now) {
         if (b.far < .076) { b.on = false; b.e.style.opacity = 0; rest.push(b); const n = rest.shift(); n.on = true; n.far = .345; n.turn = Math.random() * 6.3 }
         place(b)
     }
-    sky(now); requestAnimationFrame(frame)
+    sky(now); next = requestAnimationFrame(frame)
 }
-const go = () => { last = 0; if (calm.matches) { for (const b of bits) { if (b.on) place(b); else b.e.style.opacity = 0 }; sky(0) } else requestAnimationFrame(frame) }
+const go = () => { cancelAnimationFrame(next); last = 0; if (calm.matches) { for (const b of bits) { if (b.on) place(b); else b.e.style.opacity = 0 }; sky(0) } else next = requestAnimationFrame(frame) }   // a hidden tab keeps its last frame waiting, so that one goes first
 // Go too near the hole and everything goes in, which takes longer than it feels
 let fall = 0
 document.querySelector(".hero").addEventListener("click", e => {

@@ -4,7 +4,8 @@ const plain = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, 
 
 // A link to something that is folded away opens it
 function unfold() {
-    const e = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)))
+    let id; try { id = decodeURIComponent(location.hash.slice(1)) } catch { return }   // a mangled link, with a stray % in it
+    const e = id && document.getElementById(id)
     if (e && e.tagName === "DETAILS") { e.open = true; e.scrollIntoView() }
 }
 addEventListener("hashchange", unfold); unfold()
