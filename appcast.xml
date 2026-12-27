@@ -7,6 +7,42 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Nightboot</title>
         <sparkle:bundleIdentifier>com.ebonlabs.nightboot</sparkle:bundleIdentifier>
         <item>
+            <title>0.22</title>
+            <pubDate>Sun, 27 Dec 2026 09:40:59 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>0.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[This version fixes a lot of small things, mostly around downloads and updates.
+
+**New**
+
+* Nightboot checks that a system fits your drive before it downloads it, and counts the space you keep for your own files.
+* Picking another version of a system while it downloads now switches to the one you picked.
+* Cancelling an update to Nightboot at the wrong moment no longer hides it until you open the app again.
+
+**Also fixed**
+
+* A damaged macOS download is noticed and downloaded again.
+* If Apple doesn't answer about one version of macOS, you can still use the others.
+* Automatic updates wait while you're going through the steps to set up a drive.
+* Hiren's BootCD PE, OpenIndiana and Super GRUB2 Disk are recognised when you drag them in.
+* Network boot closes connections to computers that were switched off.
+* In Terminal, `nightboot list` shows your own images by name.
+
+There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
+
+**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
+
+**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
+
+**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.22-beta/Nightboot.dmg" length="62026665" type="application/octet-stream" sparkle:edSignature="OhIqrdHpKJ/seAxkpA7jHZD+wsV/UPJRT3p/xojB0DpZk140x3tltd5vBbcPgEH4KFviy2+Ijtv+uiO6WMiGCA=="/>
+        </item>
+        <item>
             <title>0.21</title>
             <pubDate>Sun, 27 Dec 2026 06:09:53 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -56,50 +92,9 @@ The guide is now [on the web](https://ebonlabs.github.io/ELR-Nightboot/guide/) t
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/ELR-Nightboot/releases/download/v0.20-beta/Nightboot.dmg" length="56269694" type="application/octet-stream" sparkle:edSignature="F/MuYIdhZfunNr1+V7DWDoegMmxqKzRHXAMc4Mb8PlH1QKsp5jHq1BODfov03Ojy1j08ea6MsrzTmD+RtPloCg=="/>
         </item>
-        <item>
-            <title>0.19</title>
-            <pubDate>Sun, 27 Dec 2026 04:09:24 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>0.19</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Nightboot now keeps itself up to date. This is the last version you need to download by hand.
-
-**Updates**
-
-* Nightboot looks for a new version when you open it and once a day, and gets it ready in the background.
-* When one is ready, a card appears in the window and in the menu bar. Restart when it suits you.
-* An update never interrupts a drive being written, a download or network boot.
-* To look for yourself, or to turn automatic updates off, go to Settings, About. Check for updates is in the Nightboot menu too.
-* Every update is checked before it is installed. One that has been changed on the way is refused.
-
-**Menu bar**
-
-* Nightboot has its own icon in the menu bar, with a new drop down. A violet dot shows when it is busy.
-* Closing the window leaves Nightboot running in the menu bar. To stop it, choose Quit.
-
-**Version numbers**
-
-* Numbering starts again at 0.19 beta, which follows 1.0 beta 18. Version 1.0 is being kept for the first finished release.
-
-**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
-
-**To install,** open the disk image and drag Nightboot into Applications, replacing the old one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/ELR-Nightboot/issues), with
-
-* the make and model of the computer or handheld you started, and whether the key or buttons in the guide were right
-* whether Secure Boot was on
-* which systems opened and which didn't
-* if you used network boot, how much memory the PC has and how far it got
-* on a handheld, whether the sticks, sound and Wi-Fi worked
-* a photo of anything odd, including the boot menu
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/ELR-Nightboot/releases/download/v0.19-beta/Nightboot.dmg" length="56269707" type="application/octet-stream" sparkle:edSignature="3hpdJMX5nOV2R99av26ZCPsX1uSqM9ZQE7CWWalUaajax2jYhxLt/nc93lRCRSGl6aaKZUMTEwPxhfH7msKzBQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: lDNnuAZBMSnin4Z3T/z+FoXxjDSPQGFAybg8qMseUIzz4BCdxnIgoUhnHUCVZpkDeGylxjlWRcVmJLPAGVKgDg==
-length: 7134
+edSignature: KgSxJI4+bK3OehLBpYr/75hwKoU+tO4Bd0n5anD7jloVcwM9E93SSYSuAm2o5M9ewUjEYz6MKZyF0cKtHXLzAg==
+length: 7025
 -->
