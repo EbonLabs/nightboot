@@ -22,7 +22,9 @@ Setting up a new drive erases it, so check there is nothing on it you want to ke
 
 ## What it costs
 
-Nightboot is free while in beta. After that, the plan is a trial that doesn't lock you out when it ends. It will ask you now and then to buy a licence, and carry on working if you don't. We also plan to take donations, for anyone who would like to chip in.
+Nightboot is free while in beta. After that, the plan is a trial that doesn't lock you out when it ends. It will ask you now and then to buy a licence, and carry on working if you don't. If you'd like to chip in before then, you can do it on Ko-fi. It's completely optional.
+
+[![Support Ebon Labs on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G3N62D7ZDZ)
 
 ## Something wrong?
 
