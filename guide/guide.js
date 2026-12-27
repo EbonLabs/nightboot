@@ -1,4 +1,4 @@
-// Search, the key finder and the menu on phones. Everything can be read without them.
+// Search and the menu on phones. Everything can be read without them.
 const root = document.currentScript.dataset.guide
 const plain = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’']/g, "")
 
@@ -44,16 +44,6 @@ addEventListener("keydown", e => { if (e.key === "/" && !/INPUT|TEXTAREA/.test(d
 const menu = document.querySelector(".side button")
 if (menu) { const small = matchMedia("(max-width: 860px)"), fit = () => { menu.hidden = !small.matches }; fit(); small.addEventListener("change", fit)
     menu.addEventListener("click", () => menu.setAttribute("aria-expanded", menu.getAttribute("aria-expanded") !== "true")) }
-
-for (const k of document.querySelectorAll(".keys")) {
-    const label = k.querySelector(".find"); if (!label) continue
-    const input = label.querySelector("input"), none = k.querySelector(".none"); label.hidden = false
-    input.addEventListener("input", () => {
-        const q = plain(input.value).trim(); let any = false
-        for (const s of k.querySelectorAll("section")) { let some = false; for (const l of s.querySelectorAll("li")) { l.hidden = !plain(l.dataset.make).includes(q); some ||= !l.hidden }; s.hidden = !some; any ||= some }
-        none.hidden = any
-    })
-}
 
 // A soft light follows the pointer over the cards
 for (const c of document.querySelectorAll(".cards a")) c.addEventListener("pointermove", e => { const r = c.getBoundingClientRect(); c.style.setProperty("--x", e.clientX - r.left + "px"); c.style.setProperty("--y", e.clientY - r.top + "px") })

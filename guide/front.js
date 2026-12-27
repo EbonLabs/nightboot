@@ -26,50 +26,25 @@ function sky(now) {
 }
 function frame(now) {
     if (!seen || document.hidden || calm.matches) { last = 0; return }
-    const dt = last ? Math.min(.05, (now - last) / 1000) : 0; last = now
+    const dt = last ? Math.min(.05, (now - last) / 1000) : 0; last = now; const pull = fall > 0 ? 14 : 1; fall -= dt
     for (const b of bits) if (b.on) {
-        b.turn += dt * .19 * Math.pow(.2 / b.far, 1.5); b.far -= dt * .0042 * Math.pow(.2 / b.far, 2)   // quicker and closer, until it is gone
+        b.turn += dt * .19 * Math.pow(.2 / b.far, 1.5); b.far -= dt * .0042 * pull * Math.pow(.2 / b.far, 2)   // quicker and closer, until it is gone
         if (b.far < .076) { b.on = false; b.e.style.opacity = 0; rest.push(b); const n = rest.shift(); n.on = true; n.far = .345; n.turn = Math.random() * 6.3 }
         place(b)
     }
     sky(now); requestAnimationFrame(frame)
 }
 const go = () => { last = 0; if (calm.matches) { for (const b of bits) { if (b.on) place(b); else b.e.style.opacity = 0 }; sky(0) } else requestAnimationFrame(frame) }
+// Go too near the hole and everything goes in, which takes longer than it feels
+let fall = 0
+document.querySelector(".hero").addEventListener("click", e => {
+    const r = space.getBoundingClientRect(), x = (e.clientX - r.left) / wide - HOLE.x, y = (e.clientY - r.top) / wide - HOLE.y
+    if (e.target.closest("a, button, .looks") || Math.hypot(x, y) > .075 || document.querySelector(".hero .lost")) return
+    fall = 2.6; const p = document.createElement("p"); p.className = "lost"; p.setAttribute("role", "status"); p.textContent = "That little detour cost you 51 years."; p.style.left = (HOLE.x * wide + r.left) + "px"; p.style.top = (HOLE.y * wide + r.top - space.parentElement.getBoundingClientRect().top) + "px"
+    space.parentElement.append(p); setTimeout(() => p.remove(), 5200)
+})
 size(); for (const b of bits) if (b.on) place(b)
 sky(0); go()
 new IntersectionObserver(l => { const was = seen; seen = l[0].isIntersecting; if (seen && !was) go() }).observe(space.parentElement)
 document.addEventListener("visibilitychange", () => { if (!document.hidden) go() }); calm.addEventListener("change", go); addEventListener("resize", () => { size(); if (calm.matches) go() })
 new MutationObserver(() => { if (calm.matches) go() }).observe(document.documentElement, { attributeFilter: ["data-look", "data-theme"] })
-
-// The boot menu
-const folders = JSON.parse(document.getElementById("menu").textContent), screen = document.querySelector(".screen"), list = screen.querySelector(".list"), keys = screen.querySelector(".keys"), boot = screen.querySelector(".boot")
-let open = null, at = 1, kept = 1, run = 0
-const button = (cls, text, f) => { const b = document.createElement("button"); b.type = "button"; b.className = cls; b.innerHTML = text; b.addEventListener("click", f); return b }
-function mark(i, focus) { const l = [...list.children]; at = (i + l.length) % l.length; l.forEach((b, n) => { b.classList.toggle("on", n === at); b.tabIndex = n === at ? 0 : -1 }); if (focus) l[at].focus({ preventScroll: true }), l[at].scrollIntoView({ block: "nearest" }) }
-function draw(focus) {
-    list.replaceChildren(...(open === null ? folders.map((f, i) => row(f.icon, f.name, () => { kept = i; open = i; at = 0; draw(true) })) : folders[open].systems.map(s => row(s.sign, s.name, () => start(s)))))
-    keys.replaceChildren(key("↵", open === null ? "Open" : "Boot", () => list.children[at].click()), ...(open === null ? [] : [key("Esc", "Back", back)]), key("F6", "Light/Dark", () => document.querySelector(".theme").click())); mark(at, focus)
-}
-function row(sign, name, f) { const b = button("item", sign, f), s = document.createElement("span"); s.textContent = name; b.append(s); b.addEventListener("pointermove", () => { if (!b.classList.contains("on")) mark([...list.children].indexOf(b)) }); return b }
-function key(k, what, f) { return button("", `<kbd>${k}</kbd>${what}`, f) }
-function back() { if (open !== null) { open = null; at = kept; draw(true) } }
-async function start(s) {
-    const mine = ++run, wait = ms => new Promise(r => setTimeout(r, calm.matches ? 0 : ms)); boot.replaceChildren(); boot.hidden = false
-    const say = (t, cls) => { const p = document.createElement("p"); p.textContent = t; if (cls) p.className = cls; boot.append(p); return p }
-    const stop = button("button quiet", "Back to the menu", close); boot.append(stop); stop.focus({ preventScroll: true })
-    for (const [t, ms] of [[`Loading ${s.name}`, 420], ["Finding a processor", 380], ["Counting the memory twice", 460], ["Dimming the lights", 520]]) {
-        const p = say(t + " "); stop.before(p); await wait(ms); if (mine !== run) return
-        const ok = document.createElement("span"); ok.className = "ok"; ok.textContent = "OK"; p.append(ok)
-    }
-    await wait(350); if (mine !== run) return
-    stop.before(say(s.says || `${s.name} is raring to go.`, "says"), say("On a real drive it would be starting now. This is only a web page, so your computer is safe."))
-    const get = document.createElement("a"); get.className = "button"; get.href = document.querySelector(".hero .button").href; get.textContent = "Get the real thing"; stop.before(get); boot.scrollTop = 9999
-}
-function close() { run++; boot.hidden = true; list.children[at].focus({ preventScroll: true }) }
-list.addEventListener("keydown", e => {
-    if (e.key === "ArrowDown") mark(at + 1, true); else if (e.key === "ArrowUp") mark(at - 1, true); else if (e.key === "Home") mark(0, true); else if (e.key === "End") mark(-1, true)
-    else if (e.key === "Escape" || e.key === "ArrowLeft") back(); else if (e.key === "ArrowRight" && open === null) list.children[at].click(); else if (e.key === "F6") document.querySelector(".theme").click(); else return
-    e.preventDefault()
-})
-boot.addEventListener("keydown", e => { if (e.key === "Escape") close() })
-draw()
