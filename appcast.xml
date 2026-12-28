@@ -7,6 +7,37 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Nightboot</title>
         <sparkle:bundleIdentifier>com.ebonlabs.nightboot</sparkle:bundleIdentifier>
         <item>
+            <title>0.28</title>
+            <pubDate>Mon, 28 Dec 2026 03:31:44 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>0.28</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[This version puts the new icon on the screens you see before a computer starts.
+
+**New**
+
+* The boot menu on your drive has the new icon, light on dark menus and dark on light ones, in every theme.
+* The network boot menu has it too.
+* Drives you've already set up get the new boot menu. It goes on by itself if you keep the drive up to date automatically, or you can put it on from System updates.
+
+**Behind the scenes**
+
+* Nightboot's themes and window are now shared with the other Ebon Labs apps, so an improvement to one can reach them all. Everything looks and works as it did.
+
+There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
+
+**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
+
+**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
+
+**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.28-beta/Nightboot.dmg" length="62317077" type="application/octet-stream" sparkle:edSignature="yXwJuc+iIursgN2+Llsa5ONWAmTXCEVVEX0oj7/hvvkeOVM3m6zzaiegVbuRB1k3SFCNVYLZWbFfstCD/NXKCQ=="/>
+        </item>
+        <item>
             <title>0.27</title>
             <pubDate>Mon, 28 Dec 2026 02:17:51 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -64,48 +95,9 @@ There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, s
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.26-beta/Nightboot.dmg" length="62176385" type="application/octet-stream" sparkle:edSignature="CtynDnVoHC44ErR8p0VhjGCHeECaF/VlH9Gg4DcV9x/Kc0lWqHfFbtViQ1tO8wXzdRGbaCHwkGoKgkmbIrOrAQ=="/>
         </item>
-        <item>
-            <title>0.25</title>
-            <pubDate>Sun, 27 Dec 2026 20:02:54 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>25</sparkle:version>
-            <sparkle:shortVersionString>0.25</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[This version looks after your drive better when something goes wrong, and fixes a window that wouldn't come back.
-
-**New**
-
-* Clicking Nightboot in the Dock brings its window back after you close it.
-* If a drive fills up or something fails half way, the system, boot menu theme or drivers that were already there stay.
-* Everything Nightboot is built on, with every licence, now opens inside the app. Go to Settings, About and choose Full licences.
-
-**Also fixed**
-
-* Switching on Update when plugged in just as a download finishes now starts the updates straight away.
-* Nightboot checks there's enough space before it changes drivers, handheld files or the boot menu theme.
-* If macOS doesn't open the drive again after a Ventoy update, Nightboot says so and tells you what to do.
-* MINIX downloads over a secure connection.
-* The internet entry in Network boot uses a secure connection where the computer can. On older PCs that can't, the menu says so.
-* Decky plugins no longer get a warning about full control when they don't ask for it.
-* Leftovers from work that was cut short are cleared away.
-
-Some systems saved on this Mac by an earlier version will download once more when you add them to a drive.
-
-There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
-
-**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
-
-**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
-
-**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.25-beta/Nightboot.dmg" length="61989216" type="application/octet-stream" sparkle:edSignature="TkIKH3kxojbPVuZ+q42RVG4/MSH+jrW86/Mp+K6W5/0+ab8ac+nMHR2o6mj8rTX0HJkfD64J+dWn8dZX2hKUBQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: jKO/ir4+TeJmwbgFCt3m5LwkdWL+ju3Cses4dtruxegIi7bX7UglR/QiTdd4qp9p7QdEAYVLYpK+mrzqTx8XAg==
-length: 7816
+edSignature: 5055Uzvqn9PMkbIAJ90IVuAIA4iziIG1UZ/8yGDJGHI2i0sJ2SGaPD4sBRKarwPFi/49NUwH0ds3fnHexIzGDQ==
+length: 7189
 -->
