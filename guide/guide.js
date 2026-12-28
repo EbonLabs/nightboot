@@ -2,6 +2,9 @@
 const root = document.currentScript.dataset.guide
 const plain = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’']/g, "")
 
+// Where a word is in the text itself, as the plain one leaves out apostrophes
+function place(text, word) { const n = plain(text).indexOf(word); let i = 0, seen = 0; while (seen < n) seen += plain(text[i++]).length; return n < 0 ? 0 : i }
+
 // A link to something that is folded away opens it
 function unfold() {
     let id; try { id = decodeURIComponent(location.hash.slice(1)) } catch { return }   // a mangled link, with a stray % in it
@@ -23,7 +26,7 @@ async function search() {
     hits.replaceChildren(...found.map(({ r }) => {
         const a = document.createElement("a"), b = document.createElement("b"), s = document.createElement("span"); a.href = root + r[3]; b.textContent = r[0]; a.append(b)
         if (r[1]) { const t = document.createElement("small"); t.textContent = r[1]; a.append(t) }
-        const at = Math.max(0, plain(r[2]).indexOf(words[0]) - 40), from = at ? r[2].indexOf(" ", at) + 1 : 0
+        const at = Math.max(0, place(r[2], words[0]) - 40), from = at ? r[2].indexOf(" ", at) + 1 : 0
         let bit = r[2].slice(from, from + 130); if (r[2].length > from + 130) bit = bit.replace(/[\s,.:;]*\s\S*$/, "") + "…"   // whole words only
         s.textContent = (from ? "…" : "") + bit; a.append(s); return a
     }))
