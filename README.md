@@ -12,6 +12,8 @@ Nightboot sets up a USB drive that starts a computer into a menu of operating sy
 
 You need a Mac with macOS 14 or later, Apple silicon or Intel.
 
+**On Windows?** A Windows version is in very early development. There's nothing to download yet.
+
 1. Download `Nightboot.dmg` from the newest version under [Releases](https://github.com/EbonLabs/nightboot/releases).
 2. Open it and drag Nightboot into Applications.
 3. Open Nightboot. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**, then go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
