@@ -7,6 +7,37 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Nightboot</title>
         <sparkle:bundleIdentifier>com.ebonlabs.nightboot</sparkle:bundleIdentifier>
         <item>
+            <title>0.27</title>
+            <pubDate>Mon, 28 Dec 2026 02:17:51 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>0.27</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[This version tidies up the icons and gets better at noticing your drives.
+
+**New**
+
+* The menu bar icon now matches your Mac, light in light mode and dark in dark mode, and changes with it straight away.
+* The icon and name on the About page are centred, and the icon stands out in both modes.
+
+**Also fixed**
+
+* Nightboot asks again if your Mac is too busy to say which drives are plugged in, so it's less likely to say there's no drive when there is one.
+* When several drives come and go at once, Nightboot no longer waits for them all to settle before it looks.
+
+There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
+
+**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
+
+**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
+
+**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.27-beta/Nightboot.dmg" length="62240734" type="application/octet-stream" sparkle:edSignature="ru7x4yKvOXFkbxCjdoEuDQHff0PC5Wc9oUpJfE417Mewhj3QftWuyipuugRRNMbI8Y1D/dAdVyUDRUm1O2PiDA=="/>
+        </item>
+        <item>
             <title>0.26</title>
             <pubDate>Mon, 28 Dec 2026 01:46:22 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -72,43 +103,9 @@ There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, s
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.25-beta/Nightboot.dmg" length="61989216" type="application/octet-stream" sparkle:edSignature="TkIKH3kxojbPVuZ+q42RVG4/MSH+jrW86/Mp+K6W5/0+ab8ac+nMHR2o6mj8rTX0HJkfD64J+dWn8dZX2hKUBQ=="/>
         </item>
-        <item>
-            <title>0.24</title>
-            <pubDate>Sun, 27 Dec 2026 17:13:41 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>0.24</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Network boot needs far less memory in this version, Bazzite works with it, and Nightboot has a new logo.
-
-**New**
-
-* Over the network, most Linux desktops now read from your Mac as they go instead of loading into memory first. Most need about 4 GB, where Ubuntu used to need 11.
-* Bazzite starts and installs over the network, with 6 GB of memory.
-* A new logo, in the app, on the boot menu and on the websites.
-
-**Network boot**
-
-* Your Mac stays awake while a computer is reading from it, and the Network boot page says so. Leave the lid open until it has finished.
-* If the network drops for a moment, the computer waits and carries on.
-* Nightboot asks before you stop network boot or quit while a computer still needs it.
-* Your Mac's own File Sharing can stay on for Linux. Only Windows needs it off.
-
-There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
-
-**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
-
-**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
-
-**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.24-beta/Nightboot.dmg" length="61817315" type="application/octet-stream" sparkle:edSignature="r1Qm6LdR9DERa7zKoP13L5gAt3usif0VBRD3mCUe5spvRRX2Sy+JmEl0YY8xshL3UvGp2Era9kziVVpBGy/1Dg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: z1n0d93/tIWxuGxjUEo9wc8jlYRBJ/fCXSxM92uM3EUG8A7YiAGC/A3KokgYzLmL9wJwwBGUUGgotPeEs90fAQ==
-length: 8057
+edSignature: jKO/ir4+TeJmwbgFCt3m5LwkdWL+ju3Cses4dtruxegIi7bX7UglR/QiTdd4qp9p7QdEAYVLYpK+mrzqTx8XAg==
+length: 7816
 -->
