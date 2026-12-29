@@ -7,6 +7,42 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Nightboot</title>
         <sparkle:bundleIdentifier>com.ebonlabs.nightboot</sparkle:bundleIdentifier>
         <item>
+            <title>0.31</title>
+            <pubDate>Tue, 29 Dec 2026 19:42:32 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>0.31</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Nightboot starts with far fewer questions to other websites, and the tiles on Systems tell you more about your drive.
+
+**New**
+
+* Only have Fedora COSMIC on your drive? The Fedora tile now shows that one, and says it's on the drive. It works for every system that comes with several desktops, and for versions made for ARM computers.
+* The box where you choose a version has a button that opens the maker's website.
+
+**Better**
+
+* When it opens, Nightboot only looks for new versions of what you have, on your drive or kept on your Mac. It looks up the rest when you open a list of systems.
+* The pages where you choose systems for a new drive show the version and size you're about to download, even if the drive already has an older one.
+
+**Fixed**
+
+* A system on your drive shows the size of its own file. If you had an older version, it used to show the size of the newest one.
+* Test versions are no longer listed among the finished older ones when GitHub limits how often Nightboot can ask.
+
+There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
+
+**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
+
+**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
+
+**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.31-beta/Nightboot.dmg" length="62283646" type="application/octet-stream" sparkle:edSignature="m62ZMDKzvi7+jwylMg76N/ReppFRO7rrjP7eYw60qFIpC/u6tlNy9pusJPuNtGJDEbhd/jf8oW9IkX1r1mgRCg=="/>
+        </item>
+        <item>
             <title>0.30</title>
             <pubDate>Tue, 29 Dec 2026 16:25:28 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -70,40 +106,9 @@ There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, s
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.29-beta/Nightboot.dmg" length="62154783" type="application/octet-stream" sparkle:edSignature="H6aaZtj2Ij59zCvvhwUFaw13/kqI9KH0jnDQu0vtrhxJq5ILrwN29SUNXwbd/tIxNkcKgCPxiYuF4MIXalMrCw=="/>
         </item>
-        <item>
-            <title>0.28</title>
-            <pubDate>Mon, 28 Dec 2026 03:31:44 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>28</sparkle:version>
-            <sparkle:shortVersionString>0.28</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[This version puts the new icon on the screens you see before a computer starts.
-
-**New**
-
-* The boot menu on your drive has the new icon, light on dark menus and dark on light ones, in every theme.
-* The network boot menu has it too.
-* Drives you've already set up get the new boot menu. It goes on by itself if you keep the drive up to date automatically, or you can put it on from System updates.
-
-**Behind the scenes**
-
-* Nightboot's themes and window are now shared with the other Ebon Labs apps, so an improvement to one can reach them all. Everything looks and works as it did.
-
-There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
-
-**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
-
-**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
-
-**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.28-beta/Nightboot.dmg" length="62317077" type="application/octet-stream" sparkle:edSignature="yXwJuc+iIursgN2+Llsa5ONWAmTXCEVVEX0oj7/hvvkeOVM3m6zzaiegVbuRB1k3SFCNVYLZWbFfstCD/NXKCQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: OE9m+OMrosNaXIHSwpDJGYeTF2c26RQP+XoxDXJmprmMNol398ECZY7TInMERUt/hSSm5bn0hRVqT5ymgV7nBA==
-length: 7256
+edSignature: 7DLEOHS9otY6xzW05LrYhSorSrKdwLsv3O3Qk2H4OiOdLC89EUsY8b7MqAvTa/dQlhxAsZXeetNbb3KQIT7RAQ==
+length: 7669
 -->
