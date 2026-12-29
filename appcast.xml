@@ -7,6 +7,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Nightboot</title>
         <sparkle:bundleIdentifier>com.ebonlabs.nightboot</sparkle:bundleIdentifier>
         <item>
+            <title>0.29</title>
+            <pubDate>Tue, 29 Dec 2026 02:41:14 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>29</sparkle:version>
+            <sparkle:shortVersionString>0.29</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[This is a small one. The app itself works just as it did in 0.28.
+
+**New**
+
+* The disk image you download has a new picture, matching the other Ebon Labs apps.
+
+**Behind the scenes**
+
+* The code Nightboot shares with the other Ebon Labs apps has been tidied up, ready for a Windows version. That's in very early development, so there's no download yet.
+
+There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
+
+**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
+
+**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
+
+**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.29-beta/Nightboot.dmg" length="62154783" type="application/octet-stream" sparkle:edSignature="H6aaZtj2Ij59zCvvhwUFaw13/kqI9KH0jnDQu0vtrhxJq5ILrwN29SUNXwbd/tIxNkcKgCPxiYuF4MIXalMrCw=="/>
+        </item>
+        <item>
             <title>0.28</title>
             <pubDate>Mon, 28 Dec 2026 03:31:44 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -68,36 +97,9 @@ There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, s
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.27-beta/Nightboot.dmg" length="62240734" type="application/octet-stream" sparkle:edSignature="ru7x4yKvOXFkbxCjdoEuDQHff0PC5Wc9oUpJfE417Mewhj3QftWuyipuugRRNMbI8Y1D/dAdVyUDRUm1O2PiDA=="/>
         </item>
-        <item>
-            <title>0.26</title>
-            <pubDate>Mon, 28 Dec 2026 01:46:22 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>26</sparkle:version>
-            <sparkle:shortVersionString>0.26</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[This version is about looks. Nightboot has a new logo that changes with your theme, and a new app icon for light mode.
-
-**New**
-
-* The name in the corner now sits in a badge of its own, in the colours of the theme you pick. It's in the sidebar and the menu bar too.
-* The app icon is a soft lavender in light mode, and easier to look at in the Dock. The dark one is unchanged.
-* Ventoy has its own logo under System updates, drawn to match the others and your theme.
-
-There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
-
-**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
-
-**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
-
-**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.26-beta/Nightboot.dmg" length="62176385" type="application/octet-stream" sparkle:edSignature="CtynDnVoHC44ErR8p0VhjGCHeECaF/VlH9Gg4DcV9x/Kc0lWqHfFbtViQ1tO8wXzdRGbaCHwkGoKgkmbIrOrAQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 5055Uzvqn9PMkbIAJ90IVuAIA4iziIG1UZ/8yGDJGHI2i0sJ2SGaPD4sBRKarwPFi/49NUwH0ds3fnHexIzGDQ==
-length: 7189
+edSignature: vS+JbzhinEds7cvHjvlIrr6HruRHpx22FnfX+57gvzrjIp9MByh9vyzDmRMcppyEoE/7d75MmBhXOzidrKB7Bw==
+length: 7075
 -->
