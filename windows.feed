@@ -1,0 +1,18 @@
+b9bd882a25f9362a08b46a260da58da7b56a110d418756d5da99a5a9dc5b88b55a4d07f744c47fcad8af251d9f1a1224721d534b1d6f6947910f6450b0f5190d
+{
+ "app": "Nightboot for Windows",
+ "versions": [
+  {
+   "version": "0.1.0",
+   "beta": true,
+   "notes": [
+    "Set up a USB stick or memory card with a menu of operating systems, and keep them all up to date",
+    "Drives work in Nightboot on the Mac too, and the other way round",
+    "Installs without an administrator and keeps itself up to date"
+   ],
+   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.1-beta/Nightboot-setup.exe",
+   "size": 43104199,
+   "sha256": "9bf7a70db87705677dd919183d8d14229548d851f63c9f3d2ab1ffb356552961"
+  }
+ ]
+}
