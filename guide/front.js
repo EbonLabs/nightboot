@@ -48,3 +48,5 @@ sky(0); go()
 new IntersectionObserver(l => { const was = seen; seen = l[0].isIntersecting; if (seen && !was) go() }).observe(space.parentElement)
 document.addEventListener("visibilitychange", () => { if (!document.hidden) go() }); calm.addEventListener("change", go); addEventListener("resize", () => { size(); if (calm.matches) go() })
 new MutationObserver(() => { if (calm.matches) go() }).observe(document.documentElement, { attributeFilter: ["data-look", "data-theme"] })
+// The newest Windows version, from the list its own updates use. Without an answer the button leads to all the releases
+fetch("windows.feed", { cache: "no-cache" }).then(r => r.ok ? r.text() : Promise.reject()).then(t => { const v = JSON.parse(t.slice(t.indexOf("\n"))).versions[0]; if (v.url.startsWith("https://github.com/EbonLabs/nightboot/")) for (const a of document.querySelectorAll("[data-windows]")) a.href = v.url }).catch(() => {})

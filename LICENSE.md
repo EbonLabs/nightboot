@@ -5,7 +5,7 @@ Copyright (c) 2026 Ebon Labs. All rights reserved.
 These terms cover your use of Nightboot and the downloads, guides, and files in this repository. By downloading or using the app, you agree to these terms.
 
 ## 1. What you can do
-You may download, install, and use Nightboot on Macs you own or control, for personal or commercial use.
+You may download, install, and use Nightboot on computers you own or control, for personal or commercial use.
 
 Nightboot is free to use while in beta. Future paid versions will be covered by the terms shown at purchase.
 
@@ -27,7 +27,7 @@ Nothing in these terms excludes or limits liability for:
 - Any statutory rights you have as a consumer under the Consumer Rights Act 2015 or any other liability that cannot lawfully be excluded or limited under UK law.
 
 ## 5. Third-party software
-Nightboot bundles third-party open-source components (including Sparkle, GRUB, and shim). Those components remain under their own licences, which are included inside the app bundle. Nothing in these terms restricts your rights under those open-source licences.
+Nightboot bundles third-party open-source components (including Sparkle, GRUB, and shim on the Mac, and Tauri on Windows). Those components remain under their own licences, which are included inside the app. Nothing in these terms restricts your rights under those open-source licences.
 
 ## 6. Governing law
 These terms are governed by the laws of England and Wales. If you are a UK consumer living in Scotland or Northern Ireland, you may also bring legal proceedings in your local courts.
