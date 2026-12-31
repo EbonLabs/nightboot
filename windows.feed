@@ -1,18 +1,18 @@
-eca5aafa3f819f4a0757ae2b2b976b681c2fa1f16ef053a2a05b5205eac50ccbadaa285536ca368fd052c8db5e54ed7a253502b7b0f5bfb0f9870a34f2e0c309
+2465ad9ea0e4b4a4bf80537cd9ed63b4e8b7ef3b0c3e48981d248ffe3f604b2619386089f22418d57e7b56e636b721f8fd5ab1e610e8a7c80bc8a83adc1ec007
 {
  "app": "Nightboot for Windows",
  "versions": [
   {
-   "version": "0.4.0",
+   "version": "0.5.0",
    "beta": true,
    "notes": [
-    "Handhelds: drivers, tools and steps for the Steam Deck, ROG Ally and more",
-    "Just one system on a drive or card, such as for a Raspberry Pi",
-    "Fixes \"error 1\" when erasing a drive that holds a Linux installer"
+    "Wi-Fi, a login and more for Raspberry Pi systems and Home Assistant, set before the first start",
+    "Asks whether to switch when you plug in another drive",
+    "moOde can be set up from here, as it needs a login before it starts"
    ],
-   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.4-beta/Nightboot-setup.exe",
-   "size": 43622888,
-   "sha256": "30db50a7f646ff5c5acd07eac37c5d9a309d108eba199eba675eea915a88780e"
+   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.5-beta/Nightboot-setup.exe",
+   "size": 43797683,
+   "sha256": "8ce09a92063c3df1cc8f04ebf2f829478200fa5749fbca22d8b314b2795ffc20"
   }
  ]
 }
