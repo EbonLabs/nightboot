@@ -52,9 +52,10 @@ The Mac app came first, and the Windows one is catching up. A drive made on one 
 | Updates itself | Yes | Yes |
 | USB sticks and memory cards | Yes | Yes |
 | External hard drives and SSDs | Yes | Yes |
-| Just one system on a drive or card | Yes | Planned |
+| Just one system on a drive or card | Yes | Yes |
+| A drive with only a Windows installer | Yes | Planned |
 | Drivers for PCs that hide their disk or network | Yes | Planned |
-| Handheld setup, such as the ROG Ally and Steam Deck | Yes | Planned |
+| Handheld setup, such as the ROG Ally and Steam Deck | Yes | Yes |
 | Network boot | Yes | Planned |
 | In a terminal | Yes | Planned |
 | macOS installers | Yes | No |
