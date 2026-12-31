@@ -6,7 +6,7 @@
 
 Nightboot sets up a USB drive that starts a computer into a menu of operating systems. Pick the ones you want and it downloads them from their makers, checks them and keeps the copies on your drive up to date. It can also write a single system to a drive or memory card, or start other computers over your network. The Windows version is new and [does less for now](#mac-or-windows).
 
-![The Systems page, with the most popular systems and every kind down the side](images/systems.jpg)
+![The Boot menu page, with the most popular systems and every kind down the side](images/systems.jpg)
 
 ## Download
 
@@ -53,7 +53,7 @@ The Mac app came first, and the Windows one is catching up. A drive made on one 
 | USB sticks and memory cards | Yes | Yes |
 | External hard drives and SSDs | Yes | Yes |
 | Just one system on a drive or card | Yes | Yes |
-| Wi-Fi, a login and more, set before the first start | Planned | Yes |
+| Wi-Fi, a login and more, set before the first start | Yes | Yes |
 | A drive with only a Windows installer | Yes | Planned |
 | Drivers for PCs that hide their disk or network | Yes | Planned |
 | Handheld setup, such as the ROG Ally and Steam Deck | Yes | Yes |
