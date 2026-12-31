@@ -7,6 +7,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Nightboot</title>
         <sparkle:bundleIdentifier>com.ebonlabs.nightboot</sparkle:bundleIdentifier>
         <item>
+            <title>0.33</title>
+            <pubDate>Thu, 31 Dec 2026 17:54:33 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>0.33</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Once your drive is ready, Nightboot tells you what to do next with the system you put on it.
+
+**New**
+
+* After you put one system on a drive, Nightboot tells you how to start it and what comes next. For Raspberry Pi OS, that's connecting a screen and keyboard to choose a name and password. For OctoPi and Volumio, it's the address to open in a browser.
+* Some systems come with a name and password for the first login, such as DietPi, Kali and Ubuntu Server on a Raspberry Pi. Nightboot now shows them, so you don't have to look them up.
+* If you chose a handheld, the page names it and says how to start it from the drive.
+
+There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
+
+**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
+
+**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
+
+**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.33-beta/Nightboot.dmg" length="62530323" type="application/octet-stream" sparkle:edSignature="JWDKQ5HnbQrLqt57ijH5oxbSJigh+UpXfij/g1PXcNhOohnPsXCGXlBKVwrIoLyNXDxbviX0etB6zYDtMgVdDw=="/>
+        </item>
+        <item>
             <title>0.32</title>
             <pubDate>Thu, 31 Dec 2026 12:47:35 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -75,44 +102,9 @@ There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, s
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.31-beta/Nightboot.dmg" length="62283646" type="application/octet-stream" sparkle:edSignature="m62ZMDKzvi7+jwylMg76N/ReppFRO7rrjP7eYw60qFIpC/u6tlNy9pusJPuNtGJDEbhd/jf8oW9IkX1r1mgRCg=="/>
         </item>
-        <item>
-            <title>0.30</title>
-            <pubDate>Tue, 29 Dec 2026 16:25:28 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>30</sparkle:version>
-            <sparkle:shortVersionString>0.30</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[The Drive page has had a tidy, and there's more of the black hole to look at.
-
-**New**
-
-* The Drive page has the artwork behind the whole window. One line tells you how the drive is doing, and one card has its space, Ventoy, systems and automatic updates.
-* When you set up a drive, the pages where you choose systems match the rest of the app.
-
-**Better**
-
-* Checking for a new Ventoy no longer uses up GitHub's hourly limit, so it's less likely to be turned away when lots of checks come from the same network.
-* The guide's pictures show the new pages.
-
-**Behind the scenes**
-
-* The list of systems, the boot menus and the icons are now shared with the Windows version, which is still in very early development. There's no download for it yet.
-
-There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
-
-**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
-
-**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
-
-**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.30-beta/Nightboot.dmg" length="62275969" type="application/octet-stream" sparkle:edSignature="g7CH+JgGscK/fp6UdhYZJ+eSY48jauMWm3PRcaDbQXBu4P9f6Gggn+E1+Y+PB1cqvFIn9507VUBbWS9LYwitDg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: XvaZh9C0SgbQnqVw7G358+pcKqjTGlD4lLEwfHDofeEOlKbNzHExLxCJUaZds09IMaNKylUCixHO+AIJY/CcDw==
-length: 7877
+edSignature: Tyj8OfPeEq7aZaTJeiBozC1Qvu2bQV+58HWdpupWhskP3FFF9Qw8aIky7CUE3sEd39RKXS+/ChIZgmSvs6M9Ag==
+length: 7755
 -->
