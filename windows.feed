@@ -1,18 +1,18 @@
-ec092903d8e17a21414deaeae388a526e75359a0c99d9a1d0cf8ba7fadc05a7802cb436664b3944566459ec5906c2fdd4df1a5f57095444e073dcae430795a04
+eca5aafa3f819f4a0757ae2b2b976b681c2fa1f16ef053a2a05b5205eac50ccbadaa285536ca368fd052c8db5e54ed7a253502b7b0f5bfb0f9870a34f2e0c309
 {
  "app": "Nightboot for Windows",
  "versions": [
   {
-   "version": "0.2.0",
+   "version": "0.4.0",
    "beta": true,
    "notes": [
-    "Set up external hard drives and SSDs, with a reminder if there may be backups on them",
-    "Choose another drive before you set one up, when more than one is plugged in",
-    "Installing over an older version keeps your settings and no longer asks for permission"
+    "Handhelds: drivers, tools and steps for the Steam Deck, ROG Ally and more",
+    "Just one system on a drive or card, such as for a Raspberry Pi",
+    "Fixes \"error 1\" when erasing a drive that holds a Linux installer"
    ],
-   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.2-beta/Nightboot-setup.exe",
-   "size": 43110636,
-   "sha256": "5fd69e7fccaad2add08bc1efe7cb7857fc15c206306e415ff09358a934706cc7"
+   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.4-beta/Nightboot-setup.exe",
+   "size": 43622888,
+   "sha256": "30db50a7f646ff5c5acd07eac37c5d9a309d108eba199eba675eea915a88780e"
   }
  ]
 }
