@@ -7,6 +7,41 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Nightboot</title>
         <sparkle:bundleIdentifier>com.ebonlabs.nightboot</sparkle:bundleIdentifier>
         <item>
+            <title>0.34</title>
+            <pubDate>Thu, 31 Dec 2026 22:35:39 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>0.34</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Set up Wi-Fi and a login before a Raspberry Pi starts for the first time, and find your way around more easily.
+
+**New**
+
+* Settings before the first start. Many systems for a Raspberry Pi, and some for a PC, can join your Wi-Fi and have a login ready the first time they start. You can also turn on remote login and choose a network name, language and time zone. Nightboot only shows what a system uses. Your login password goes on the drive scrambled, but anyone who has the card can read the Wi-Fi password.
+* A new page called Ready to run. Say what it will run on, such as a Pi 5 or a PC, and see the systems that run straight from the stick or card.
+* Imager now opens on your drive, with three ways to use it: Boot menu for many systems on one drive, One system to give it all to just one, and Ready to run. Drivers, Windows setup and handhelds are under Drive options.
+* When you plug in another drive, Nightboot asks whether to switch to it.
+* More systems, including Recalbox, Volumio and umbrelOS for a PC, and Lakka, OpenWrt and Anthias for a Raspberry Pi.
+
+**Better**
+
+* Tails on a drive of its own now uses the USB version, which can keep your files. It couldn't before.
+* Slax is now the current edition.
+* If Ventoy can't be downloaded, Nightboot now names the real reason.
+
+There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
+
+**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
+
+**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
+
+**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.34-beta/Nightboot.dmg" length="63742388" type="application/octet-stream" sparkle:edSignature="sUmWRbHwgPE0E5GP6fGIRg5AFqHdVTYGl+/cS5yhTpIPnAzYZJU4eCTBD2QW5mMZl+S+bLzgFnhG+PFrzFewCw=="/>
+        </item>
+        <item>
             <title>0.33</title>
             <pubDate>Thu, 31 Dec 2026 17:54:33 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -66,45 +101,9 @@ There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, s
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.32-beta/Nightboot.dmg" length="62292409" type="application/octet-stream" sparkle:edSignature="j2wrCjXQdkc4M8pJOzdZmNwDNRqMi5K8sXARKQ1Iof1/dtDoJdCrY8aN+jK27HWKsZi0skOX8UyJcaQvawWEAw=="/>
         </item>
-        <item>
-            <title>0.31</title>
-            <pubDate>Tue, 29 Dec 2026 19:42:32 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>31</sparkle:version>
-            <sparkle:shortVersionString>0.31</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Nightboot starts with far fewer questions to other websites, and the tiles on Systems tell you more about your drive.
-
-**New**
-
-* Only have Fedora COSMIC on your drive? The Fedora tile now shows that one, and says it's on the drive. It works for every system that comes with several desktops, and for versions made for ARM computers.
-* The box where you choose a version has a button that opens the maker's website.
-
-**Better**
-
-* When it opens, Nightboot only looks for new versions of what you have, on your drive or kept on your Mac. It looks up the rest when you open a list of systems.
-* The pages where you choose systems for a new drive show the version and size you're about to download, even if the drive already has an older one.
-
-**Fixed**
-
-* A system on your drive shows the size of its own file. If you had an older version, it used to show the size of the newest one.
-* Test versions are no longer listed among the finished older ones when GitHub limits how often Nightboot can ask.
-
-There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
-
-**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
-
-**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
-
-**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.31-beta/Nightboot.dmg" length="62283646" type="application/octet-stream" sparkle:edSignature="m62ZMDKzvi7+jwylMg76N/ReppFRO7rrjP7eYw60qFIpC/u6tlNy9pusJPuNtGJDEbhd/jf8oW9IkX1r1mgRCg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Tyj8OfPeEq7aZaTJeiBozC1Qvu2bQV+58HWdpupWhskP3FFF9Qw8aIky7CUE3sEd39RKXS+/ChIZgmSvs6M9Ag==
-length: 7755
+edSignature: TZiYmfyrZ/MXSNLZ0N3DiBXcxBFv8uOVg5/nGbGR2imt0IFqANO2hAxDCJt8e3dL/axJIZ9iSg05H7YwrYrXAg==
+length: 8048
 -->
