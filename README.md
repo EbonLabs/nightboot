@@ -51,7 +51,7 @@ The Mac app came first, and the Windows one is catching up. A drive made on one 
 | Twelve themes, for the app and the boot menu | Yes | Yes |
 | Updates itself | Yes | Yes |
 | USB sticks and memory cards | Yes | Yes |
-| External hard drives and SSDs | Yes | Planned |
+| External hard drives and SSDs | Yes | Yes |
 | Just one system on a drive or card | Yes | Planned |
 | Drivers for PCs that hide their disk or network | Yes | Planned |
 | Handheld setup, such as the ROG Ally and Steam Deck | Yes | Planned |
