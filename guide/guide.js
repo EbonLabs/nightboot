@@ -9,7 +9,7 @@ function place(text, word) { const n = plain(text).indexOf(word); let i = 0, see
 function unfold() {
     let id; try { id = decodeURIComponent(location.hash.slice(1)) } catch { return }   // a mangled link, with a stray % in it
     const e = id && document.getElementById(id)
-    if (e && e.tagName === "DETAILS") { e.open = true; e.scrollIntoView() }
+    const fold = e && e.closest("details"); if (fold) { fold.open = true; e.scrollIntoView() }   // or something inside it, such as one key
 }
 addEventListener("hashchange", unfold); unfold()
 
@@ -45,30 +45,44 @@ hits.addEventListener("click", () => { hits.hidden = true })
 document.addEventListener("click", e => { if (!box.contains(e.target)) hits.hidden = true })
 addEventListener("keydown", e => { if (e.key === "/" && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); field.focus() } })
 
-const menu = document.querySelector(".side button")
-if (menu) { const small = matchMedia("(max-width: 860px)"), fit = () => { menu.hidden = !small.matches }; fit(); small.addEventListener("change", fit)
-    menu.addEventListener("click", () => menu.setAttribute("aria-expanded", menu.getAttribute("aria-expanded") !== "true")) }
-
-// A soft light follows the pointer over the cards
-for (const c of document.querySelectorAll(".cards a")) c.addEventListener("pointermove", e => { const r = c.getBoundingClientRect(); c.style.setProperty("--x", e.clientX - r.left + "px"); c.style.setProperty("--y", e.clientY - r.top + "px") })
-
 // Steps can be ticked off, and stay ticked until the tab is closed
 const calm = matchMedia("(prefers-reduced-motion: reduce)")
 document.querySelectorAll("main ol").forEach((list, n) => {
     const key = "steps " + location.pathname + " " + n, items = [...list.children]; let did = []
     try { did = JSON.parse(sessionStorage.getItem(key)) ?? [] } catch {}
+    const acts = list.classList.contains("acts") && stage(list)   // the steps that are acted out have a big button, and a drive that fills up
     const ticks = items.map((li, i) => {
-        const b = document.createElement("button"); b.type = "button"; b.className = "tick"; b.setAttribute("aria-label", `Step ${i + 1} done`); b.title = "Tick this off"; li.prepend(b)
+        const b = document.createElement("button"); b.type = "button"; b.className = "tick"; b.setAttribute("aria-label", `${acts ? "Done that, step" : "Step"} ${i + 1}${acts ? "" : " done"}`); b.title = "Tick this off"; acts ? li.append(b) : li.prepend(b)
         b.addEventListener("click", () => { const on = !did.includes(i); did = on ? [...did, i] : did.filter(x => x !== i); show(); if (on && did.length === items.length) party(b) }); return b
     })
     function show() {
         items.forEach((li, i) => { li.classList.toggle("did", did.includes(i)); ticks[i].setAttribute("aria-pressed", did.includes(i)) })
         try { sessionStorage.setItem(key, JSON.stringify(did)) } catch {}
+        if (acts) { ticks.forEach((b, i) => { b.textContent = did.includes(i) ? "Done!" : "Done that" }); acts(did.length, items.length, () => { did = []; show(); list.scrollIntoView(); ticks[0].focus({ preventScroll: true }) }); return }
         const old = list.nextElementSibling?.classList.contains("done") ? list.nextElementSibling : null, all = did.length === items.length
         if (!all) old?.remove()
         else if (!old) { const p = document.createElement("p"), again = document.createElement("button"); p.className = "done"; p.setAttribute("role", "status"); p.append("All done. Nice work!", again); again.type = "button"; again.textContent = "Start again"; again.addEventListener("click", () => { did = []; show(); ticks[0].focus() }); list.after(p) }
     }
     show()
+})
+function stage(list) {
+    const gauge = list.parentNode.querySelector(".gauge"), next = list.parentNode.nextElementSibling, end = next?.classList.contains("end") ? next : null, title = end?.querySelector("h2"), text = end?.querySelector("p"), before = [title?.textContent, text?.textContent]; gauge.hidden = false; if (end) end.hidden = false
+    return (n, all, again) => {
+        const full = n === all; gauge.querySelector("i").style.width = n / all * 100 + "%"; gauge.firstChild.textContent = `${gauge.dataset.name}: ${full ? "all done!" : `${n} of ${all}`}`
+        if (!end) return   // a page with several lists has no party
+        end.classList.toggle("party", full); [title.textContent, text.textContent] = full ? [end.dataset.title, end.dataset.text] : before; for (const x of end.querySelectorAll(".confetti, button")) x.remove()
+        if (!full) return
+        const b = document.createElement("button"); b.type = "button"; b.textContent = "Start again"; b.addEventListener("click", again); text.after(b)
+        if (!calm.matches) for (let i = 0; i < 36; i++) { const c = document.createElement("i"); c.className = "confetti"; c.style.cssText = `--x:${Math.random() * 100}%;--t:${-Math.random() * 2.4}s;--c:${["#a78bfa", "#ff7eb6", "#ffb454", "#6cb6ff", "#ff8a70", "#fff"][i % 6]}`; end.append(c) }
+    }
+}
+// The characters in the pictures, and the guests at the party. /shared/cast.js comes after this, and without it the pictures are only emptier
+addEventListener("DOMContentLoaded", () => {
+    if (typeof cast === "undefined") return
+    const draw = (e, kind, mouth) => { const k = cast.kinds[kind]; e.innerHTML = `<svg viewBox="${-k.w / 2} ${-k.h / 2} ${k.w} ${k.h}">${k.draw(mouth)}</svg>` }
+    for (const e of document.querySelectorAll("[data-draw]")) draw(e, ...e.dataset.draw.split(" "))
+    const guests = document.querySelector(".guests"); if (guests) [["usb", "violet"], ["floppy", "pink"], ["laptop", "amber"], ["sd", "blue"], ["bin", "coral"]].forEach(([kind, colour], n) => { const e = document.createElement("div"); e.className = "thing"; e.style.cssText = `--c:${cast.colours[colour]};--w:${cast.kinds[kind].w}px;--n:${n}`; draw(e, kind, "smile"); guests.append(e) })
+    const all = document.querySelector(".ways details"); if (all) { document.addEventListener("click", e => { if (!all.contains(e.target)) all.open = false }); all.addEventListener("keydown", e => { if (e.key === "Escape") { all.open = false; all.firstElementChild.focus() } }) }
 })
 function party(from) {
     if (calm.matches) return

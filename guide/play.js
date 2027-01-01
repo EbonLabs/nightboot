@@ -24,7 +24,7 @@
         keys(e) {
             const left = el("div"), cap = el("div", "cap"), box = el("input"), makes = el("div", "makes"); e.classList.add("finder"); cap.setAttribute("role", "status"); box.type = "search"; box.placeholder = "Dell, ASUS, Steam Deck…"; box.setAttribute("aria-label", "The make of your computer"); box.autocomplete = "off"
             left.append(el(e.closest(".front") ? "h2" : "h3", "", "Which key opens the boot menu?"), el("p", "", "Type the make of your computer."), box, makes); left.firstChild.style.cssText = "font: 650 23px/1.2 Saira, sans-serif; margin: 0"; left.children[1].style.color = "var(--mid)"; e.append(left, cap)
-            const show = r => { const row = el("div", "caps-row pop"); r[4].split(",").forEach((step, n) => { if (n) row.append("then"); step.split("+").forEach((k, i) => { if (i) row.append("+"); row.append(el("span", "bigkey" + (k.length > 4 ? " long" : ""), k)) }) }); const p = el("p", "", el("b", "", r[0]), document.createElement("br"), r[1] + "."); cap.replaceChildren(row, p) }
+            const show = r => { const row = el("div", "caps-row pop"); r[4].split(",").forEach((step, n) => { if (n) row.append("then"); step.split("+").forEach((k, i) => { if (i) row.append("+"); row.append(el("span", "bigkey" + (k.length > 4 ? " long" : ""), k)) }) }); const p = el("p", "", el("b", "", r[0]), document.createElement("br"), r[1] + "."); if (r[3]) p.append(document.createElement("br"), `BIOS settings: ${r[3]}`); cap.replaceChildren(row, p) }
             const find = q => { const w = plain(q).trim(), l = [...data.keys, ...(w.length > 2 ? ships : [])].filter(r => plain(r[0]).includes(w)); return [...l.filter(r => plain(r[0]).startsWith(w)), ...l] }
             const list = () => { const l = [...new Set(box.value.trim() ? find(box.value) : data.usual.map(n => data.keys.find(r => r[0] === n)))].slice(0, 6); makes.replaceChildren(...l.map(r => { const b = button("chip", r[0], () => { show(r); only(makes, b) }); if (box.value.trim() && r[2]) b.append(el("small", "", r[2])); return b })); if (box.value.trim()) l[0] ? show(l[0]) : cap.replaceChildren(el("p", "", "That make isn't listed. Try F12, F11, F10, F9, F8, F7 and Esc.")) }
             box.addEventListener("input", list); list(); show(data.keys.find(r => r[0] === data.usual[0]))
@@ -99,7 +99,7 @@
         themes(e) { start(e, "Try them on", "Pick a theme and this site changes with it, pictures too."); e.append(el("div", "looks big")) },
         // Folds sorted by where it goes wrong
         trouble(e) {
-            start(e, "Where does it go wrong?", "Pick the closest one and the list below gets shorter."); const l = el("div", "chips"), folds = [...document.querySelectorAll("main > details")]; e.append(l)
+            start(e, "Where does it go wrong?", "Pick the closest one and the list below gets shorter."); const l = el("div", "chips"), folds = [...document.querySelectorAll(".folds details")]; e.append(l)
             for (const k of [{ name: "Show everything" }, ...data.trouble]) { const b = button("chip", k.name, () => { only(l, b); for (const d of folds) { d.hidden = k.ids ? !k.ids.includes(d.id) : false; if (!d.hidden) { d.classList.remove("pop"); void d.offsetWidth; d.classList.add("pop") } } }, k.icon); b.setAttribute("aria-pressed", !k.ids); l.append(b) }
             const back = () => { if (location.hash && folds.some(d => "#" + d.id === location.hash && d.hidden)) l.firstChild.click() }; addEventListener("hashchange", back)
         }
@@ -107,10 +107,10 @@
     for (const e of document.querySelectorAll(".play[data-play]")) things[e.dataset.play]?.(e)
 
     // Pictures open large
-    for (const i of document.querySelectorAll(".with-side main .shot")) i.addEventListener("click", () => { const d = el("dialog", "zoom"), big = el("img"); big.src = i.currentSrc || i.src; big.alt = i.alt; d.append(big); document.body.append(d); d.addEventListener("click", () => d.close()); d.addEventListener("close", () => d.remove()); d.showModal() })
+    for (const i of document.querySelectorAll("#main .shot")) i.addEventListener("click", () => { const d = el("dialog", "zoom"), big = el("img"); big.src = i.currentSrc || i.src; big.alt = i.alt; d.append(big); document.body.append(d); d.addEventListener("click", () => d.close()); d.addEventListener("close", () => d.remove()); d.showModal() })
 
-    // The way through remembers where somebody has been
+    // The drawer remembers where somebody has been
     const read = () => { try { return JSON.parse(localStorage.getItem("been")) ?? [] } catch { return [] } }, here = document.body.dataset.topic; let been = read()
     if (here && !been.includes(here)) { been.push(here); try { localStorage.setItem("been", JSON.stringify(been)) } catch {} }
-    for (const a of document.querySelectorAll(".route a")) if (been.includes(a.dataset.id)) { a.classList.add("been"); a.title = "You've read this one" }
+    for (const a of document.querySelectorAll(".plugs a")) if (been.includes(a.dataset.id)) { a.classList.add("been"); a.title = "You've read this one" }
 }

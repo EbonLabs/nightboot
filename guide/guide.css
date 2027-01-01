@@ -20,23 +20,12 @@ input { width: 100%; font: inherit; font-size: 15px; color: inherit; background:
 
 main { min-width: 0 } h1 { font-size: 30px; font-weight: 650 } .lead { color: var(--mid); font-size: 17px; margin-top: 6px }
 .front { width: min(1080px, 100% - 40px); margin: 12px auto 0 } .front h2 { font-size: 19px; font-weight: 600; margin: 34px 0 12px }
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px }
-.cards a, .next a { color: inherit; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 16px } .cards a:hover, .next a:hover { border-color: var(--press); background: var(--lift) }
-.cards a { padding: 18px 20px; display: flex; flex-direction: column } .cards .icon { width: 38px; height: 38px; padding: 9px; background: var(--tint); border-radius: 11px; margin-bottom: 12px } .cards span { color: var(--mid); font-size: 14.5px }
 
-.with-side { width: min(1080px, 100% - 40px); margin: 36px auto 0; display: grid; grid-template-columns: 232px minmax(0, 700px); gap: 52px }
-.side > div { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow: auto; padding-bottom: 12px }
-.side h2 { font-size: 13px; font-weight: 600; color: var(--dim); margin: 20px 0 6px 12px } .side div h2:first-child { margin-top: 0 }
-.side a { display: flex; align-items: center; gap: 10px; padding: 6px 12px; border-radius: 10px; color: var(--soft); text-decoration: none; font-size: 14px; line-height: 1.4 } .side a .icon { width: 16px; height: 16px }
-.side a:hover { background: var(--hit); color: var(--strong) } .side a[aria-current] { background: var(--accent); color: var(--on); font-weight: 600 } .side a[aria-current] .icon { stroke: var(--on) }
-.side button { display: flex; align-items: center; gap: 10px; width: 100%; font: inherit; font-weight: 600; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px }
+.next a { color: inherit; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 16px } .next a:hover { border-color: var(--press); background: var(--lift) }
 
-.jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 28px } .jump a { font-size: 13.5px; line-height: 1.4; padding: 5px 13px; border: 1px solid var(--line); border-radius: 99px; color: var(--soft); text-decoration: none } .jump a:hover { border-color: var(--press); color: var(--strong) }
-main > h2 { font-size: 21px; font-weight: 600; margin: 38px 0 10px } .with-side main > p, .with-side main > ol, .with-side main > aside, .with-side main > dl { margin-top: 18px } .with-side main > h2 + * { margin-top: 0 } .with-side main > .lead { margin-top: 6px }
 main p, main li, dd { color: var(--soft) } main b { color: var(--strong); font-weight: 600 }
-ol { list-style: none; padding: 0; counter-reset: n } ol li { counter-increment: n; position: relative; padding: 3px 0 18px 48px } ol li:last-child { padding-bottom: 0 }
-ol li::before { content: counter(n); position: absolute; left: 0; top: 0; width: 31px; height: 31px; border-radius: 50%; background: var(--accent); color: var(--on); font-weight: 600; font-size: 14px; display: grid; place-items: center }
-ol li:not(:last-child)::after { content: ""; position: absolute; left: 14.5px; top: 31px; bottom: 0; width: 2px; background: var(--rail) }
+ol { list-style: none; padding: 0; counter-reset: n }
+
 aside { display: flex; gap: 12px; background: var(--warnbg); border: 1px solid var(--warnline); border-radius: 14px; padding: 14px 16px } aside .icon { stroke: var(--warn); margin-top: 3px }
 details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-top: 10px } .lead + details { margin-top: 24px } details[open] { border-color: var(--edge) }
 summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 13px 18px; cursor: pointer; list-style: none; border-radius: 14px } summary::-webkit-details-marker { display: none }
@@ -45,39 +34,43 @@ dl { display: grid; gap: 8px } dl > div { background: var(--card); border: 1px s
 
 .shot { display: block; width: 100%; height: auto; margin-top: 22px; border: 1px solid var(--line); border-radius: 14px }
 
-.keys h3 { font-size: 16px; font-weight: 600; margin: 22px 0 8px } .keys ul { list-style: none; padding: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden }
-.keys li { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 12px 18px } .keys li + li { border-top: 1px solid var(--faint) } .keys li:target { background: var(--tint) } .keys p { font-size: 14.5px; line-height: 1.5 } .keys .quiet { color: var(--dim) }
 .caps { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 6px; flex: 0 0 236px } kbd { font: 600 13px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; white-space: nowrap; background: var(--key); border: 1px solid var(--keyline); border-bottom-width: 3px; border-radius: 8px; padding: 8px 11px } .then { color: var(--dim); font-size: 13px }
 .after { border-top: 1px solid var(--faint); padding-top: 28px } .next { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px } .next a { display: flex; align-items: center; gap: 11px; padding: 13px 16px; font-size: 14.5px; line-height: 1.35 } .next .icon:last-child { margin-left: auto; width: 16px; stroke: var(--dim) }
 footer { width: min(1080px, 100% - 40px); margin: 64px auto 0; padding: 26px 0 40px; border-top: 1px solid var(--faint); display: flex; flex-wrap: wrap; align-items: center; gap: 12px 26px; font-size: 14px } footer .maker { margin-right: auto }
 
 /* The livelier parts */
-.top { position: relative; border-bottom: 1px solid var(--faint) } .top .in { position: relative; width: min(1080px, 100% - 40px); margin: auto; padding: 64px 0 60px } .top h1 { font-size: clamp(30px, 5vw, 46px) } .top .lead { max-width: 25em; margin-top: 10px }
-.top .art { position: absolute; right: max(-160px, calc(50% - 760px)); top: 50%; width: 900px; aspect-ratio: 16 / 10; transform: translateY(-46%); -webkit-mask: linear-gradient(90deg, #0000 8%, #000 45%); mask: linear-gradient(90deg, #0000 8%, #000 45%) }
-header .gap { margin-left: auto } .clip { position: absolute; inset: 0; overflow: hidden } .top .search { max-width: 440px; margin: 26px 0 0; z-index: 4 } .top .search input { height: 52px; font-size: 16.5px; padding-left: 48px; border-color: var(--edge) } .top .search input:hover { border-color: var(--accent) } .top .search > .icon { left: 18px; top: 16px; width: 20px } .top .hits { left: 0; right: auto }
-.title { position: relative; display: flex; align-items: center; gap: 20px; padding: 26px 28px; overflow: hidden; background: var(--card); border: 1px solid var(--line); border-radius: 22px } .title .art { position: absolute; inset: 0 0 0 auto; width: 300px; background-position: 88% 40%; background-size: 480px; -webkit-mask: linear-gradient(90deg, #0000, #000 60%); mask: linear-gradient(90deg, #0000, #000 60%) }
-.title > .icon { position: relative; width: 58px; height: 58px; padding: 14px; background: var(--accent); stroke: var(--on); border-radius: 17px } .title > div:last-child { position: relative; max-width: 350px }
-.cards a { transition: transform .22s cubic-bezier(.3, 1.6, .5, 1), border-color .2s, background .2s; position: relative; overflow: hidden } .cards a::before { content: ""; position: absolute; inset: 0; opacity: 0; transition: opacity .25s; background: radial-gradient(240px circle at var(--x, 50%) var(--y, 0%), var(--tint), #0000) } .cards a > * { position: relative }
-.cards a:hover, .cards a:focus-visible { transform: translateY(-4px) } .cards a:hover::before { opacity: 1 } .cards .icon { transition: transform .3s cubic-bezier(.3, 1.8, .5, 1), background .2s, stroke .2s } .cards a:hover .icon, .cards a:focus-visible .icon { transform: rotate(-8deg) scale(1.12); background: var(--accent); stroke: var(--on) }
+header .gap { margin-left: auto }
+
 .next .icon:last-child { transition: transform .2s } .next a:hover .icon:last-child { transform: translateX(4px) }
-ol li .tick { position: absolute; left: 0; top: 0; z-index: 1; width: 31px; height: 31px; padding: 0; border: 0; border-radius: 50%; background: none; cursor: pointer } ol li .tick::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid var(--accent); opacity: 0; transform: scale(.8); transition: .2s } ol li .tick:hover::after { opacity: .6; transform: none }
-ol li.did::before { content: "\2713"; animation: pop .35s cubic-bezier(.3, 1.8, .5, 1) } ol li.did { color: var(--dim) } ol li { transition: color .2s }
+
 .done { display: flex; align-items: center; gap: 10px; margin-top: 16px; padding: 12px 18px; border-radius: 14px; background: var(--tint); color: var(--strong) !important; font-weight: 600; animation: pop .4s cubic-bezier(.3, 1.5, .5, 1) } .done button { margin-left: auto; font: inherit; font-weight: 500; font-size: 14px; color: var(--link); background: none; border: 0; cursor: pointer; text-decoration: underline }
 .spark { position: fixed; z-index: 20; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); pointer-events: none }
 @keyframes pop { from { transform: scale(.6) } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; animation: none !important } }
-@media (max-width: 860px) { .title { margin-top: 4px } }
-@media (max-width: 620px) { .top .in { padding: 40px 0 38px } .top .art { opacity: .28; right: -330px } .title { padding: 20px; gap: 15px } .title > .icon { width: 46px; height: 46px; padding: 11px; border-radius: 14px } .title .art { opacity: .3 } .pick .looks { right: -46px } }
 
-@media (max-width: 860px) {
-    .cards { grid-template-columns: 1fr 1fr } .with-side { display: block; margin-top: 20px } .side { margin-bottom: 26px } .side > div { position: static; max-height: none; padding-top: 14px } .side button:not([hidden])[aria-expanded=false] + div { display: none }
-}
+@media (max-width: 620px) {   .pick .looks { right: -46px } }
+
 @media (max-width: 620px) {
     header > div { gap: 12px } .button, header .home { display: none } .search { flex: 1 } .logo .wordmark { width: 104px } input { font-size: 16px } .search input { padding-right: 6px } .hits { right: -50px }
-    .cards { grid-template-columns: 1fr; gap: 10px } .cards a { padding: 14px 16px; display: grid; grid-template-columns: 38px 1fr; column-gap: 14px } .cards .icon { grid-row: span 2; margin: 2px 0 0 } h1 { font-size: 26px }
-    .keys li { flex-direction: column; align-items: flex-start; gap: 10px } .caps { flex: none; justify-content: flex-start }
+       h1 { font-size: 26px }
+     .caps { flex: none; justify-content: flex-start }
 }
-/* The guide's first page has the Ebon Labs characters, from /shared/cast.js, and their colours. The pages to read stay calm */
-.top h1 { font-size: clamp(34px, 5.6vw, 60px); font-weight: 720; letter-spacing: -.015em } .top h1 em { font-style: normal; color: var(--link); display: block } .top > .cast { position: absolute; z-index: 2; bottom: -2px; right: max(20px, 50% - 540px) } .crowd { width: min(1080px, 100% - 40px); margin: 90px auto -2px; justify-content: space-between } .crowd ~ footer { margin-top: 0; border-top: 3px solid var(--accent) }
-@media (max-width: 900px) { .top > .cast { display: none } } @media (max-width: 720px) { .crowd .sitter { width: calc(var(--w) * .8) } .crowd .sitter:nth-child(n + 6) { display: none } }
-@media print { header, .side, .jump, .next, .after, footer, .cast { display: none } body, main * { background: none; color: #000 !important } }
+/* The look of the Ebon Labs home page: its characters, from /shared/cast.js, a colour for each page, and headings in two colours. The words to read stay as they were */
+.blue { --own: #6cb6ff; --ownink: #9accff } .pink { --own: #ff7eb6; --ownink: #ffa3cb } .teal { --own: #5ed6c0; --ownink: #86e5d3 } .violet { --own: #a78bfa; --ownink: #c9b6ff } .coral { --own: #ff8a70; --ownink: #ffb3a1 }
+:root[data-theme=light] .blue { --ownink: #1565b3 } :root[data-theme=light] .pink { --ownink: #b0246a } :root[data-theme=light] .teal { --ownink: #0b7565 } :root[data-theme=light] .violet { --ownink: #6a48d7 } :root[data-theme=light] .coral { --ownink: #b23a1e }
+body { overflow-x: clip } h1 em, h2 em { font-style: normal; color: var(--ownink, var(--link)) } .seat { position: relative } .seat > .cast { position: absolute; z-index: 2; right: clamp(18px, 4vw, 44px); bottom: calc(100% - 3px) }
+.seat > .play, .stuck { border-color: color-mix(in srgb, var(--own) 42%, var(--line)); background: radial-gradient(80% 120% at 82% 40%, color-mix(in srgb, var(--own) 40%, var(--card)), color-mix(in srgb, var(--own) 11%, var(--card))) }
+
+.front { margin-top: 0 } .front h2 { font-size: clamp(30px, 4.4vw, 48px); font-weight: 720; letter-spacing: -.02em; line-height: 1.06; text-align: center } .front > h2 { margin: 96px 0 30px } .front .stuck h2 { margin: 0 } .front > h2:first-child { margin-top: 56px } .front .seat { margin-top: 130px } .front .seat > .play { margin: 0; border-radius: 30px; padding: clamp(22px, 3.6vw, 40px) } .front .play > h2, .front .play > h3 { font-size: clamp(25px, 3vw, 34px) }
+.stuck { padding: clamp(26px, 4vw, 48px); border: 1px solid; border-color: color-mix(in srgb, var(--own) 42%, var(--line)); border-radius: 30px } .stuck .chips { justify-content: center; margin-top: 24px } .stuck .chip { background: color-mix(in srgb, var(--own) 42%, var(--card)) } .stuck .chip:hover { background: color-mix(in srgb, var(--own) 58%, var(--card)) } .stuck .chip[aria-pressed=true] { background: var(--own); color: #15111f }
+
+/* Things to try wear the colour of their card */
+.seat > .play { --accent: var(--own); --on: #15111f; --press: color-mix(in srgb, var(--own) 82%, #fff); --icon: var(--ownink); --quiet: color-mix(in srgb, var(--own) 20%, var(--card)); --quieter: color-mix(in srgb, var(--own) 34%, var(--card)); --tint: color-mix(in srgb, var(--own) 18%, #0000) }
+/* A page to read */
+
+.after { margin-top: 64px !important; font-size: 34px !important } .next a { border-radius: 20px; padding: 17px 18px; background: color-mix(in srgb, var(--own) 12%, var(--card)); border-color: color-mix(in srgb, var(--own) 34%, var(--line)) } .next a:hover { border-color: var(--own); background: color-mix(in srgb, var(--own) 22%, var(--card)) } .next .icon { stroke: var(--ownink) }
+footer { border-top: 3px solid var(--own, var(--accent)) } .crowd { width: min(1080px, 100% - 40px); margin: 110px auto -2px; justify-content: space-between } .crowd ~ footer { margin-top: 0 }
+
+@media (max-width: 720px) { .sitter { width: calc(var(--w) * .8) } .crowd .sitter:nth-child(n + 6) { display: none } .front > h2 { margin-top: 76px } .front .seat { margin-top: 112px } }
+
+@media print { header, .next, .after, footer, .cast { display: none } body, main * { background: none; color: #000 !important } }
