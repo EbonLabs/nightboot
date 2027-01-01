@@ -58,7 +58,7 @@ The Mac app came first, and the Windows one is catching up. A drive made on one 
 | Drivers for PCs that hide their disk or network | Yes | Yes |
 | Handheld setup, such as the ROG Ally and Steam Deck | Yes | Yes |
 | Network boot | Yes | Planned |
-| In a terminal | Yes | Planned |
+| In a terminal | Yes | Yes |
 | macOS installers | Yes | No |
 
 macOS installers need Apple's own tool, which only runs on a Mac.
