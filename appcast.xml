@@ -7,6 +7,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Nightboot</title>
         <sparkle:bundleIdentifier>com.ebonlabs.nightboot</sparkle:bundleIdentifier>
         <item>
+            <title>0.37</title>
+            <pubDate>Fri, 01 Jan 2027 23:30:47 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>0.37</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Your drive has a face now, and there's something to do while it's being written.
+
+**New**
+
+* A character stands for your drive and shows what's on it, with the logo of each system. Pick from eight in Settings, Character, and each drive remembers its own. Automatic goes by what you plug in.
+* Two games to play while you wait, packing and flying. Your download or drive carries on, with its progress along the bottom.
+* Not for you? Choose "Just a bar" and you get a plain bar with the logos.
+
+There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
+
+**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
+
+**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
+
+**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.37-beta/Nightboot.dmg" length="64376926" type="application/octet-stream" sparkle:edSignature="+icUN4BqqtC0JJ9bbPWlaVTwWjbbTUBgLwhQWDFSWQkSixcA+2KBikZWEf9Cn0vwr0Qnk4INiHAWka6+llYzBg=="/>
+        </item>
+        <item>
             <title>0.36</title>
             <pubDate>Fri, 01 Jan 2027 15:42:52 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -70,44 +97,9 @@ There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, s
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.35-beta/Nightboot.dmg" length="63798696" type="application/octet-stream" sparkle:edSignature="cskDa7JndHlBaAUA4Ff8I2NfK3OX0wtOkaCtdwbVNipT7hLHL/7o0CKbkA/BwR9+JegpQNcaC+dLvn3xDlilBw=="/>
         </item>
-        <item>
-            <title>0.34</title>
-            <pubDate>Thu, 31 Dec 2026 22:35:39 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>34</sparkle:version>
-            <sparkle:shortVersionString>0.34</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Set up Wi-Fi and a login before a Raspberry Pi starts for the first time, and find your way around more easily.
-
-**New**
-
-* Settings before the first start. Many systems for a Raspberry Pi, and some for a PC, can join your Wi-Fi and have a login ready the first time they start. You can also turn on remote login and choose a network name, language and time zone. Nightboot only shows what a system uses. Your login password goes on the drive scrambled, but anyone who has the card can read the Wi-Fi password.
-* A new page called Ready to run. Say what it will run on, such as a Pi 5 or a PC, and see the systems that run straight from the stick or card.
-* Imager now opens on your drive, with three ways to use it: Boot menu for many systems on one drive, One system to give it all to just one, and Ready to run. Drivers, Windows setup and handhelds are under Drive options.
-* When you plug in another drive, Nightboot asks whether to switch to it.
-* More systems, including Recalbox, Volumio and umbrelOS for a PC, and Lakka, OpenWrt and Anthias for a Raspberry Pi.
-
-**Better**
-
-* Tails on a drive of its own now uses the USB version, which can keep your files. It couldn't before.
-* Slax is now the current edition.
-* If Ventoy can't be downloaded, Nightboot now names the real reason.
-
-There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
-
-**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
-
-**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
-
-**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.34-beta/Nightboot.dmg" length="63742388" type="application/octet-stream" sparkle:edSignature="sUmWRbHwgPE0E5GP6fGIRg5AFqHdVTYGl+/cS5yhTpIPnAzYZJU4eCTBD2QW5mMZl+S+bLzgFnhG+PFrzFewCw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 30XAhmdni9IJ+YaJKKrcrd05MO5q6t7euguDFaaTmnDmRnSSP5TZ2H1UsHe7+OL9xxcDj72cCVsgVard6fuOCA==
-length: 8239
+edSignature: j8oB92JvTnRgoKwIty2Una6UB1sVMhbz4+GDSYF8SQFrZd0snNbCxC5fDQ6B3M87BcTHEsjWattrIMqvLtb9Ag==
+length: 7442
 -->
