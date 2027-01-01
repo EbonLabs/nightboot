@@ -1,18 +1,18 @@
-638780bdf5d22a19c44ea6d0e69b7360109faa6fbfd8936465025faf11d8fe07645b2261ecadc79014e4d38dff79b40c2e23482e42d562c65f8ea7ca9c87f508
+69e752afb24ffef2545da22a791bd6fee9b665aff8dec4e72c1823e2eb8f1a62a023c36b3f5de65885bc0eca0cf7a660d2aaac85f91da5aae18b208442272304
 {
  "app": "Nightboot for Windows",
  "versions": [
   {
-   "version": "0.8.0",
+   "version": "0.9.0",
    "beta": true,
    "notes": [
-    "New: make a drive with only a Windows installer, from the One system page",
-    "It takes the same choices for Windows setup, drivers, handhelds and space for your own files",
-    "The Nightboot screen shows before Windows starts, or you can turn it off"
+    "New: type `nightboot` in any terminal, once you've added the command from Settings, under General",
+    "The menu by the clock shows your drive, what's being added and any updates, and can eject the drive",
+    "Settings has a button that explains why Windows asks for permission, and how often"
    ],
-   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.8-beta/Nightboot-setup.exe",
-   "size": 46296612,
-   "sha256": "2ddf5eb5cbbf25c91fc35d1670e105c9e6e495e8576b4f707e80ade4eddeee59"
+   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.9-beta/Nightboot-setup.exe",
+   "size": 50382233,
+   "sha256": "4ea60acb9c15d8d75488297c046ac412d09cbb876fdc859382d58f063c7e3db0"
   }
  ]
 }
