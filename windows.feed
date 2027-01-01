@@ -1,18 +1,18 @@
-0d1d5e0869e837d309fb69687ae22d8c52d817c8cc771ed5f44369fc071f213c9d3fce47b5d771bf6ae2948ec7d4d255f941560793d82995605d5cd00b7a190d
+638780bdf5d22a19c44ea6d0e69b7360109faa6fbfd8936465025faf11d8fe07645b2261ecadc79014e4d38dff79b40c2e23482e42d562c65f8ea7ca9c87f508
 {
  "app": "Nightboot for Windows",
  "versions": [
   {
-   "version": "0.7.0",
+   "version": "0.8.0",
    "beta": true,
    "notes": [
-    "New: add a driver once, and every Windows on the drive loads it by itself",
-    "Nightboot shows what it found in a driver, and warns you if a file is missing",
-    "Driver disks for Rocky, AlmaLinux, CentOS, Oracle, Fedora Server and openSUSE"
+    "New: make a drive with only a Windows installer, from the One system page",
+    "It takes the same choices for Windows setup, drivers, handhelds and space for your own files",
+    "The Nightboot screen shows before Windows starts, or you can turn it off"
    ],
-   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.7-beta/Nightboot-setup.exe",
-   "size": 44496837,
-   "sha256": "6e75473b3280f0080317b2bffa241e8ed3a1e61c1ab333082d8affed31d47114"
+   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.8-beta/Nightboot-setup.exe",
+   "size": 46296612,
+   "sha256": "2ddf5eb5cbbf25c91fc35d1670e105c9e6e495e8576b4f707e80ade4eddeee59"
   }
  ]
 }
