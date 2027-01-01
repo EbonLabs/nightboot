@@ -54,7 +54,7 @@ The Mac app came first, and the Windows one is catching up. A drive made on one 
 | External hard drives and SSDs | Yes | Yes |
 | Just one system on a drive or card | Yes | Yes |
 | Wi-Fi, a login and more, set before the first start | Yes | Yes |
-| A drive with only a Windows installer | Yes | Planned |
+| A drive with only a Windows installer | Yes | Yes |
 | Drivers for PCs that hide their disk or network | Yes | Yes |
 | Handheld setup, such as the ROG Ally and Steam Deck | Yes | Yes |
 | Network boot | Yes | Planned |
