@@ -1,18 +1,18 @@
-2f74c86731edabf3f56308ee1a4928ab06b4422727e833fe9868785c898d8d702cafdd04ee4f83c9627383952e4e23df139eab7f009a5f13f923c0c38d43950a
+0d1d5e0869e837d309fb69687ae22d8c52d817c8cc771ed5f44369fc071f213c9d3fce47b5d771bf6ae2948ec7d4d255f941560793d82995605d5cd00b7a190d
 {
  "app": "Nightboot for Windows",
  "versions": [
   {
-   "version": "0.6.0",
+   "version": "0.7.0",
    "beta": true,
    "notes": [
-    "A new first page with three choices: a boot menu, one system, or something ready to run",
-    "Ready to run shows what works on your Raspberry Pi or PC",
-    "New: umbrelOS and Anthias, and Lakka and OpenWrt for the Raspberry Pi"
+    "New: add a driver once, and every Windows on the drive loads it by itself",
+    "Nightboot shows what it found in a driver, and warns you if a file is missing",
+    "Driver disks for Rocky, AlmaLinux, CentOS, Oracle, Fedora Server and openSUSE"
    ],
-   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.6-beta/Nightboot-setup.exe",
-   "size": 44384910,
-   "sha256": "be1d4f6d23360c115e3cb977a5564cf3930316b0167c14554f2a652b6f3b370b"
+   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.7-beta/Nightboot-setup.exe",
+   "size": 44496837,
+   "sha256": "6e75473b3280f0080317b2bffa241e8ed3a1e61c1ab333082d8affed31d47114"
   }
  ]
 }
