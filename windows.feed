@@ -1,18 +1,18 @@
-2465ad9ea0e4b4a4bf80537cd9ed63b4e8b7ef3b0c3e48981d248ffe3f604b2619386089f22418d57e7b56e636b721f8fd5ab1e610e8a7c80bc8a83adc1ec007
+2f74c86731edabf3f56308ee1a4928ab06b4422727e833fe9868785c898d8d702cafdd04ee4f83c9627383952e4e23df139eab7f009a5f13f923c0c38d43950a
 {
  "app": "Nightboot for Windows",
  "versions": [
   {
-   "version": "0.5.0",
+   "version": "0.6.0",
    "beta": true,
    "notes": [
-    "Wi-Fi, a login and more for Raspberry Pi systems and Home Assistant, set before the first start",
-    "Asks whether to switch when you plug in another drive",
-    "moOde can be set up from here, as it needs a login before it starts"
+    "A new first page with three choices: a boot menu, one system, or something ready to run",
+    "Ready to run shows what works on your Raspberry Pi or PC",
+    "New: umbrelOS and Anthias, and Lakka and OpenWrt for the Raspberry Pi"
    ],
-   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.5-beta/Nightboot-setup.exe",
-   "size": 43797683,
-   "sha256": "8ce09a92063c3df1cc8f04ebf2f829478200fa5749fbca22d8b314b2795ffc20"
+   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.6-beta/Nightboot-setup.exe",
+   "size": 44384910,
+   "sha256": "be1d4f6d23360c115e3cb977a5564cf3930316b0167c14554f2a652b6f3b370b"
   }
  ]
 }
