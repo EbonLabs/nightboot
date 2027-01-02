@@ -57,7 +57,8 @@ The Mac app came first, and the Windows one is catching up. A drive made on one 
 | A drive with only a Windows installer | Yes | Yes |
 | Drivers for PCs that hide their disk or network | Yes | Yes |
 | Handheld setup, such as the ROG Ally and Steam Deck | Yes | Yes |
-| Network boot | Yes | Planned |
+| Network boot, for Linux and rescue tools | Yes | Yes |
+| Installing Windows over the network | Yes | Planned |
 | In a terminal | Yes | Yes |
 | macOS installers | Yes | No |
 
