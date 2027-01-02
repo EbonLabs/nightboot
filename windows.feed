@@ -1,18 +1,18 @@
-bdf8fdf217797d403d57903a49b48557c40547068197f1854a6be6ef45473c6e3e7a3b802de1f4fcf6938d5ed60b62b48cf64ff6ff0d0f4f9d00edb15e7ef20d
+741c727b77a694cbd57aaa345e29b0c763b717bdc8c945971b1b14bf8805ffb222d206d82a40cb31ff312564eade757f0a7dd204b9855bc378f598b3f106270b
 {
  "app": "Nightboot for Windows",
  "versions": [
   {
-   "version": "0.10.0",
+   "version": "0.11.0",
    "beta": true,
    "notes": [
-    "New: network boot, for Linux and rescue systems. Turn it on in Settings, under General",
-    "New systems can be kept on your PC, then copied to any drive without downloading them again",
-    "The window opens larger, and no longer gets too small to read"
+    "New: install Windows over the network, with the same setup choices as on a drive",
+    "Add drivers for a PC whose network card or disk isn't found",
+    "The other PC tells you what to do if it can't reach Nightboot"
    ],
-   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.10-beta/Nightboot-setup.exe",
-   "size": 50959201,
-   "sha256": "e1567b33ea297eac976932e8a80e838bad3c19c37df3df6c46f33ff6a7b25136"
+   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.11-beta/Nightboot-setup.exe",
+   "size": 51116610,
+   "sha256": "734eb10434fdc6e8be8683fa3a5649703ec582212823d3d2c1d8eb54d250f548"
   }
  ]
 }
