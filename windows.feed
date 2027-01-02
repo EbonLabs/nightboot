@@ -1,18 +1,18 @@
-741c727b77a694cbd57aaa345e29b0c763b717bdc8c945971b1b14bf8805ffb222d206d82a40cb31ff312564eade757f0a7dd204b9855bc378f598b3f106270b
+32b0d2b06cd477a706f546dbd94a00273d4be7c85a3d759fb7fd8d7ffb438d5f0c418ca9e8d303b50cec60e9acf18eef5955dc84ef91c6a8dc3adb5d1820c507
 {
  "app": "Nightboot for Windows",
  "versions": [
   {
-   "version": "0.11.0",
+   "version": "0.12.0",
    "beta": true,
    "notes": [
-    "New: install Windows over the network, with the same setup choices as on a drive",
-    "Add drivers for a PC whose network card or disk isn't found",
-    "The other PC tells you what to do if it can't reach Nightboot"
+    "New: choose Windows 10 or 11 while you set up a drive",
+    "Add a system before the drive has a boot menu, and setup puts it on",
+    "A new drive is ready sooner"
    ],
-   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.11-beta/Nightboot-setup.exe",
-   "size": 51116610,
-   "sha256": "734eb10434fdc6e8be8683fa3a5649703ec582212823d3d2c1d8eb54d250f548"
+   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.12-beta/Nightboot-setup.exe",
+   "size": 51116097,
+   "sha256": "a8b74fe65d69b6a906bb40db9f2523ea0b2808dbe2f6275a362470e774042a76"
   }
  ]
 }
