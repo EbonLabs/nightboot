@@ -71,7 +71,7 @@ Nightboot is free while in beta. After that, the plan is a trial that doesn't lo
 
 ## Something wrong?
 
-[The guide](https://ebonlabs.github.io/nightboot/guide/) is written for the Mac app, and covers how to open the boot menu on any computer and how to fix the usual problems. The Windows app has its own guide inside. If it doesn't help, [tell me here](https://github.com/EbonLabs/nightboot/issues). Please say which version of Nightboot you have, which Mac or version of Windows, and the make and model of the computer you were starting.
+[The guide](https://ebonlabs.com/nightboot/guide/) is written for the Mac app, and covers how to open the boot menu on any computer and how to fix the usual problems. The Windows app has its own guide inside. If it doesn't help, [tell me here](https://github.com/EbonLabs/nightboot/issues). Please say which version of Nightboot you have, which Mac or version of Windows, and the make and model of the computer you were starting.
 
 This place holds downloads only. The licences of everything included are inside the app.
 
