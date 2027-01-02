@@ -7,6 +7,39 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Nightboot</title>
         <sparkle:bundleIdentifier>com.ebonlabs.nightboot</sparkle:bundleIdentifier>
         <item>
+            <title>0.43</title>
+            <pubDate>Sat, 02 Jan 2027 04:24:06 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>43</sparkle:version>
+            <sparkle:shortVersionString>0.43</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Setting up a drive is much quicker, and a file that's already on your Mac no longer waits behind your downloads.
+
+**Better**
+
+* A Windows file from your Downloads, or any image of your own, now goes onto the drive while your other systems download. You can see how far along both are, and stop either one.
+* "Adding the finishing touches" writes about a tenth of what it did before your drive is ready, and now shows how far along it is. The light or dark side of the boot menu that F6 switches to is added in the background afterwards. If you unplug the drive before that's finished, Nightboot adds it next time.
+* Drive options now has "Erase and start again", to set up a drive afresh. Before, it was only in Settings. You still confirm before anything is erased.
+
+**Fixed**
+
+* The queue no longer lets what's behind it show through.
+* While Windows waits to go onto the drive, its card says so instead of "Add", and the queue shows its logo.
+* The boot menu left thousands of hidden files behind that could take up 400 MB. Nightboot now clears them away. On a drive you already have, go to Settings and choose Reinstall next to the boot menu theme.
+
+There's a [guide on the web](https://ebonlabs.com/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
+
+**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
+
+**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
+
+**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.43-beta/Nightboot.dmg" length="65599213" type="application/octet-stream" sparkle:edSignature="rXXGqbVx10SvDhCTDsHpylyHwCoI9ief4NiXvOU2/cL7Sp+JhBbfTxh+WEOf35RbjASqQulMadM8wVQe/LITCg=="/>
+        </item>
+        <item>
             <title>0.42</title>
             <pubDate>Sat, 02 Jan 2027 03:28:12 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -59,36 +92,9 @@ There's a [guide on the web](https://ebonlabs.com/nightboot/guide/) too, so you 
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.41-beta/Nightboot.dmg" length="65479726" type="application/octet-stream" sparkle:edSignature="cjAnDiiB3F4S2TyDjXWv7GUq7/QtauyvZ6vhxem5uLGVsOunUAPgDNh9G+zUTgsShqm86InWW0ow8yFKydPMDQ=="/>
         </item>
-        <item>
-            <title>0.40</title>
-            <pubDate>Sat, 02 Jan 2027 03:04:48 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>40</sparkle:version>
-            <sparkle:shortVersionString>0.40</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[You can now pick the usual Windows while you set up a drive.
-
-**New**
-
-* Windows 11 and 10 Home and Pro are on the "Choose your systems" page, at the top of the Windows list. Before, you could only add them after the drive was set up.
-* Microsoft only gives them out on its own website, so you choose how to get yours. Pick "Get it once the drive is ready" and Nightboot takes you through it when the drive is done. Or choose "I have the file" to use an ISO that's already on your Mac.
-* Nightboot keeps enough space free for them, so you don't fill the drive with other systems first.
-
-There's a [guide on the web](https://ebonlabs.com/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
-
-**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
-
-**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
-
-**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.40-beta/Nightboot.dmg" length="65498654" type="application/octet-stream" sparkle:edSignature="KVfYRfjuFarId3HOQpFFfdk/SCQ0XNVgl6LafG5vU75loCg1EYWjKpnDHuSgz5Lf5D9drE3pZWCNDPUrFpfwAw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: AYBzsDIdmj30R9PzSs7e//eFiaDEHpNBXyfmlnm1Ipwy0P0idHPeJ1qjD5y7lNEND4Aso6CkbyerFfrAzPI5AQ==
-length: 7083
+edSignature: +o0hpbUs2EP3PohLCpiKG1199mz+v29wufYvohrD8QLLFNe90GvDSAVip58OHqkoVkMoTExQU5bdq0JV0rjWBA==
+length: 7650
 -->
