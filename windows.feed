@@ -1,18 +1,18 @@
-69e752afb24ffef2545da22a791bd6fee9b665aff8dec4e72c1823e2eb8f1a62a023c36b3f5de65885bc0eca0cf7a660d2aaac85f91da5aae18b208442272304
+bdf8fdf217797d403d57903a49b48557c40547068197f1854a6be6ef45473c6e3e7a3b802de1f4fcf6938d5ed60b62b48cf64ff6ff0d0f4f9d00edb15e7ef20d
 {
  "app": "Nightboot for Windows",
  "versions": [
   {
-   "version": "0.9.0",
+   "version": "0.10.0",
    "beta": true,
    "notes": [
-    "New: type `nightboot` in any terminal, once you've added the command from Settings, under General",
-    "The menu by the clock shows your drive, what's being added and any updates, and can eject the drive",
-    "Settings has a button that explains why Windows asks for permission, and how often"
+    "New: network boot, for Linux and rescue systems. Turn it on in Settings, under General",
+    "New systems can be kept on your PC, then copied to any drive without downloading them again",
+    "The window opens larger, and no longer gets too small to read"
    ],
-   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.9-beta/Nightboot-setup.exe",
-   "size": 50382233,
-   "sha256": "4ea60acb9c15d8d75488297c046ac412d09cbb876fdc859382d58f063c7e3db0"
+   "url": "https://github.com/EbonLabs/nightboot/releases/download/windows-v0.10-beta/Nightboot-setup.exe",
+   "size": 50959201,
+   "sha256": "e1567b33ea297eac976932e8a80e838bad3c19c37df3df6c46f33ff6a7b25136"
   }
  ]
 }
