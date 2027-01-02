@@ -7,6 +7,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Nightboot</title>
         <sparkle:bundleIdentifier>com.ebonlabs.nightboot</sparkle:bundleIdentifier>
         <item>
+            <title>0.38</title>
+            <pubDate>Sat, 02 Jan 2027 00:06:25 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>0.38</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Your drive's character now greets you on the boot menu too.
+
+**New**
+
+* The character you pick for a drive sits on the corner of its boot menu, in every theme, light and dark. Drives you already have get theirs the next time you plug them in.
+* Change it in Settings, Character. "Just a bar" leaves the boot menu as it was.
+
+There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
+
+**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
+
+**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
+
+**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.38-beta/Nightboot.dmg" length="65357957" type="application/octet-stream" sparkle:edSignature="zpTfLOCO17/iXCwaOIQ23jHKCATuflEDTyiqZsheGSDaMEnUD/IIVzb/Lz5YOx/WXRZ50YuVh9MRnPgqKISACw=="/>
+        </item>
+        <item>
             <title>0.37</title>
             <pubDate>Fri, 01 Jan 2027 23:30:47 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -70,36 +96,9 @@ There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, s
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.36-beta/Nightboot.dmg" length="63871521" type="application/octet-stream" sparkle:edSignature="LGvKirMfxelhIf4wZxaY4TGmlO+KA5lrBUopFNpbsvbqcv7z7I3hUdAQ3J59c7LkEtcv3yGzPkDlPUh8o5pLAQ=="/>
         </item>
-        <item>
-            <title>0.35</title>
-            <pubDate>Thu, 31 Dec 2026 23:33:30 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>35</sparkle:version>
-            <sparkle:shortVersionString>0.35</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[A fix for Tails on a drive of its own.
-
-**Fixed**
-
-* Tails on a drive of its own always gets the whole drive now. With a separate storage drive next to it, Tails had no room for its Persistent Storage, so it couldn't save anything.
-
-**If you made a Tails drive with 0.34** and turned on "Separate storage drive", copy your files off it, then write Tails again with this version. Other Tails drives are fine.
-
-There's a [guide on the web](https://ebonlabs.github.io/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
-
-**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
-
-**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
-
-**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.35-beta/Nightboot.dmg" length="63798696" type="application/octet-stream" sparkle:edSignature="cskDa7JndHlBaAUA4Ff8I2NfK3OX0wtOkaCtdwbVNipT7hLHL/7o0CKbkA/BwR9+JegpQNcaC+dLvn3xDlilBw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: j8oB92JvTnRgoKwIty2Una6UB1sVMhbz4+GDSYF8SQFrZd0snNbCxC5fDQ6B3M87BcTHEsjWattrIMqvLtb9Ag==
-length: 7442
+edSignature: Dngg85SeCvdkVenxQhQzM2tFSF12Ygt+OloFUz7B5h0DtbHEhBi4Pk7+YdQcIB+sjrBR8OrYrAOM0+1PZz2PBA==
+length: 7358
 -->
