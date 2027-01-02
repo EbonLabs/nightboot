@@ -7,6 +7,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Nightboot</title>
         <sparkle:bundleIdentifier>com.ebonlabs.nightboot</sparkle:bundleIdentifier>
         <item>
+            <title>0.45</title>
+            <pubDate>Sat, 02 Jan 2027 09:10:59 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>45</sparkle:version>
+            <sparkle:shortVersionString>0.45</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Windows setup choices now work over network boot with the usual Windows discs.
+
+**Fixed**
+
+* Installing Windows over network boot stopped with "Windows cannot read the <ProductKey> setting" when any Windows setup choice was on. Ordinary discs, such as Windows 11 Home and Pro, now install with your choices: older PCs, a local account, no privacy questions and no automatic encryption.
+* If Windows can't reach your Mac during a network boot, it now says so after about a minute, and tells you what to check.
+
+There's a [guide on the web](https://ebonlabs.com/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
+
+**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
+
+**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
+
+**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.45-beta/Nightboot.dmg" length="66462737" type="application/octet-stream" sparkle:edSignature="NbLHtVkU1bxGWMFj+ox3vSDgMWpCDxTowv7PqvaJ8b6c6QrhXmF2YbIGWfOPEfha6NiyHDrBr8oXwl99eW6SAA=="/>
+        </item>
+        <item>
             <title>0.44</title>
             <pubDate>Sat, 02 Jan 2027 05:19:29 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -72,35 +98,9 @@ There's a [guide on the web](https://ebonlabs.com/nightboot/guide/) too, so you 
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.43-beta/Nightboot.dmg" length="65599213" type="application/octet-stream" sparkle:edSignature="rXXGqbVx10SvDhCTDsHpylyHwCoI9ief4NiXvOU2/cL7Sp+JhBbfTxh+WEOf35RbjASqQulMadM8wVQe/LITCg=="/>
         </item>
-        <item>
-            <title>0.42</title>
-            <pubDate>Sat, 02 Jan 2027 03:28:12 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>42</sparkle:version>
-            <sparkle:shortVersionString>0.42</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[You can now set up a new drive straight from the first page.
-
-**Better**
-
-* When a drive has no boot menu, the Boot menu card on the first page has a "Set up" button that takes you straight to the steps. Before, it opened the list of systems and you had to find the button there.
-* To look through the systems before you set up a drive, use the Boot menu tab along the top.
-
-There's a [guide on the web](https://ebonlabs.com/nightboot/guide/) too, so you can read it on your phone while you set up a computer.
-
-**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. For network boot you don't need the drive. Setting up a new drive erases it. A drive you set up with an earlier beta keeps working.
-
-**If you have 0.19 or later,** you don't need to download anything. Nightboot gets this version ready and asks you to restart. To get it straight away, go to Settings, About and choose Check for updates.
-
-**To install it for the first time,** open the disk image and drag Nightboot into Applications, replacing any older one. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/nightboot/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/nightboot/releases/download/v0.42-beta/Nightboot.dmg" length="65482938" type="application/octet-stream" sparkle:edSignature="RhvjHAVLH1a+LeUiaUCOpBzWvK0deixPRw4ylg49x1ORnwDhWentEvo+RsrYLJTXN/hUBCtfzjJuPQKHgsMJBg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: sFevrOX5ygAlCFKiCxHsOFoOUSlzg/fsfiE2nSGed6aI55X0gYTUhfuDqMqr96GUY4tDiTYrM2s3BLRLZ/fLCQ==
-length: 7973
+edSignature: Eoby7FFjPV0dPUZMGubZRXjs6EMEq0X3G7CTiqrMa1CANT+YlsoGyo8xSTstXp7IOPAoU6MN8Z4hNL47THhWCw==
+length: 8108
 -->
